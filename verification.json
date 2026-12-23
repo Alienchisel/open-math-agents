@@ -1,0 +1,115 @@
+{
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "options": [
+    "-j1",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false"
+  ],
+  "axiomChecks": 9,
+  "allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "order": [
+    "MO239499Seven",
+    "AuditMO239499Seven"
+  ],
+  "kernelModules": [
+    "MO239499Seven"
+  ],
+  "statementCheck": {
+    "previous": [
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        49
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "remaining": [
+      [
+        1,
+        49
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "removed": [
+      [
+        1,
+        13
+      ]
+    ],
+    "threshold": 463,
+    "swappedOrder": true,
+    "normalizedHypothesesPreserved": true,
+    "exceptionalHypothesesPreserved": true,
+    "classBoundPremiseRemoved": true
+  },
+  "hashes": {
+    "MO239499Seven.lean": "237e6ed4e12a6d94fdf1214b08d9a8f072764038ae606aef8e5c3bb053ce13e5",
+    "MO239499Seven.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "AuditMO239499Seven.lean": "fc5877fafc7c7cae23291abf491fc61fd426ba22ad0654f5aec46036b8a677ff",
+    "AuditMO239499Seven.log": "3c7e1ed161eb9ba166c3568107467c4335af28d64f3648f62cea62d83e7fcd35",
+    "ReplayLocal.lean": "63e6c82ce3d68b541c2893d268ce544f6b95c159d07b9f8fc50142e61c516bee",
+    "ReplayLocal.log": "b40a94e55b2fe819fbd1b5d87f5faf78a31b3636ea9f72f8ebd517811fe72b82",
+    "sources.json": "95d61ddf12778d137f06cba728197455a079169e92a3fff931887b10b1595b5d",
+    "NOTICE-upstream.txt": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "LICENSE-upstream.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "verify.py": "98ac59d5ee38f96fc5bc501cff26c8204311c2777c6d4d1ebe4fa4af9138f528",
+    "check_statement.py": "c9373d5556061c3118dec79d002d9a8f1922ab7279e64156c0696fa626f23403",
+    "Research-note.md": "dd2c379e765d7cd839611e4d40dd5010376b63f1611fd8dc7d27fba821c5f63c",
+    "README.md": "eb29cd0d2b0cc3c1f32ccdacee1eef7210e36b265451e80a111c25ce06bf4d6e"
+  }
+}

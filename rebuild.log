@@ -1,0 +1,9 @@
+Verified headers, order reversal, threshold, the 8-to-7 list change and the curve substitution.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+MO239499Seven passed
+AuditMO239499Seven passed
+Kernel replay passed for 1358 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms. Skipped 0 unsafe or partial declarations.
+9 axiom reports matched

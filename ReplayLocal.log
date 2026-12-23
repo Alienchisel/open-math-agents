@@ -1,0 +1,4 @@
+Kernel replay passed for 1358 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms. Skipped 0 unsafe or partial declarations.

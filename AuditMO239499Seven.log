@@ -1,0 +1,9 @@
+'MO239499.At13.Descent.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At13.Cover.unit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.seven_count' does not depend on any axioms
+'MO239499.Retro.seven_or_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.exceptional_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At13.descent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At13.five_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.seven_or_bound_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.exceptional_seven_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
