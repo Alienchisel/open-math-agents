@@ -1,0 +1,8 @@
+Rational primes in [5,309]: 61
+Root count -> number of primes: [(0, 16), (1, 35), (3, 10)]
+Roots to check: 65
+Direct expansions in (p^3,(tau-t)^3) and determinant checks: 65
+Every required root is covered exactly once.
+Relations |k| <= 50 rows 70 reached 48 remaining 17
+Relations |k| <= 309 rows 141 reached 65 remaining 0
+Relations |k| <= 2000 rows 209 reached 65 remaining 0

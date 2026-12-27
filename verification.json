@@ -1,0 +1,151 @@
+{
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "options": [
+    "-j1",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false"
+  ],
+  "allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axiomChecks": 28,
+  "order": [
+    "MO239499Six",
+    "AuditMO239499Six"
+  ],
+  "kernelModules": [
+    "MO239499Six"
+  ],
+  "statementCheck": {
+    "earlier": [
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        49
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "previous": [
+      [
+        1,
+        49
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "remaining": [
+      [
+        1,
+        49
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "removed": [
+      [
+        7,
+        31
+      ]
+    ],
+    "threshold": 463,
+    "swappedOrder": true,
+    "normalizedHypothesesPreserved": true,
+    "exceptionalHypothesesPreserved": true,
+    "bothClassBoundPremisesRemoved": true,
+    "witnessRows": 65,
+    "curveSubstitutions": 2
+  },
+  "hashes": {
+    "MO239499Six.lean": "0408c23fdf200e0856fbe602729d49248bdc826e22f5f47d0573458c5c759878",
+    "MO239499Six.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "AuditMO239499Six.lean": "b1a7bcf70b93503449ee6523fab8ea6a01ed0f671ae95a9e32cabccea001b130",
+    "AuditMO239499Six.log": "031a2e4bc7fd4e783289b016b0bce6a8a9b0377f3595511a8ebdb461b55008bc",
+    "ReplayLocal.lean": "20f119f4fa2e52a31417342b52f5e52dc49f3f928282cd7e9893b3d1bbb719f6",
+    "ReplayLocal.log": "55dee68bc69ea24e9d5621b75e6221bde9ecba2b1f837a1241214649726bee60",
+    "candidates.csv": "f6158ff4a82690436ac73cff248380b3104a9ec402fb67265534e4cdf3543f24",
+    "check_prime_norm.py": "f7f873ea25b3fd499dd7a6e9d8c98ab82cd618d0276a7eb3e963079da5401e09",
+    "check_prime_norm.log": "1786ffc695f3e22c431670defa5afbfa517a7c735414350e032cbdcf67421aa0",
+    "NOTICE-upstream.txt": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "LICENSE-upstream.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "check_statement.py": "5b3745489d13f0c8d193df6a562aa3090acb8cfd25506884bdd1b90cca14b408",
+    "verify.py": "f335e121eef6be0f685cfc4a73b41e2e15a2e62192ad44bb816a4a5055be1dff",
+    "sources.json": "1418e672056eedf5c0b43c0def2d3ecdbe281eeaba16e50e515402fd3595ea90",
+    "comparison.json": "c51b97aab4659776d965181ee4a86d4510fc41f8c9edb45d716627b3ad4eb4bc",
+    "check_statement.log": "bac0b4fee806e0c810a8effa47411d5f8bb5e08646f393d1cf58aabfee10def7",
+    "rebuild.log": "1a9a6062012f90a7cd510864b5eec15a6f7ffc550c8e8796869aa074814d35f0",
+    "README.md": "424844d76eb03b2ff68469f43a4c07f1490ba185cc606638b3a57cc11e82116a",
+    "Research-note.md": "13dfbf874c6a074c2adc2aacb0d316dc24d239af4716ee54ff7317dacbf91b7b",
+    "Wiki-check.md": "859ac8a15d18dac3a6f7e126df0eba0579b0ce2a5acd69dbf4c2e7f9dd1083f3",
+    "wiki-sources.json": "c95303bd50e0a16739debfd681cce9718a208760decd39c1792ac9a42e7c959f"
+  }
+}

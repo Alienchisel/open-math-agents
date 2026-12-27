@@ -1,0 +1,30 @@
+import MO239499Six
+
+#print axioms MO239499.At13.Descent.bound
+#print axioms MO239499.At13.Cover.unit_cover
+#print axioms MO239499.Retro.seven_count
+#print axioms MO239499.Retro.seven_or_bound
+#print axioms MO239499.Retro.exceptional_seven
+#print axioms MO239499.At13.descent_bound
+#print axioms MO239499.At13.five_of_square
+#print axioms MO239499.Retro.seven_or_bound_unconditional
+#print axioms MO239499.Retro.exceptional_seven_unconditional
+#print axioms MO239499.Split217.eight_classes
+#print axioms MO239499.Split217.five_dvd_of_pair
+#print axioms MO239499.Split217.SmallIdeals.representative
+#print axioms MO239499.Split217.PrimeNorm.divisor_power
+#print axioms MO239499.Split217.PrimeNorm.test_iff
+#print axioms MO239499.Split217.CubeTable.complete
+#print axioms MO239499.Split217.CubeTable.witness
+#print axioms MO239499.Split217.Certified.ker_cube
+#print axioms MO239499.Split217.Certified.generator
+#print axioms MO239499.Split217.Certified.prime_norm_test
+#print axioms MO239499.Split217.Certified.class_cube
+#print axioms MO239499.Split217.Certified.upper
+#print axioms MO239499.Split217.Certified.five_dvd
+#print axioms MO239499.Retro.six_count
+#print axioms MO239499.Retro.keep_six
+#print axioms MO239499.Retro.six_or_bound
+#print axioms MO239499.Retro.exceptional_six
+#print axioms MO239499.Retro.six_or_bound_unconditional
+#print axioms MO239499.Retro.exceptional_six_unconditional

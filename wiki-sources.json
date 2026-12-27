@@ -1,0 +1,2151 @@
+{
+  "revision": "e34b8236d24dbdc79db6aae53a3fdc11c6303125",
+  "scanTime": "2026-12-27T04:04:25+00:00",
+  "patterns": {
+    "curve": "(?i)elliptic|weierstrass|onCurve|shortCurve",
+    "primality": "(?i)ECPP|primality certificate",
+    "field": "(?i)classgroup|ideal[ .]class|NumberField|normalized pair|MO239499\\.|Split217|NormForm|prime[ _-]norm|Ideal\\.absNorm|descent_bound|2-torsion|modulo doubling|SixBound731|six[_ ]or[_ ]bound|exceptional_six|seven pairs|six pairs",
+    "constants": "(?<!\\d)(?:11442627|1192748|7812|91791|74214|463)(?!\\d)",
+    "pair": "(?i)(?:[<(⟨]\\s*7\\s*,\\s*31\\s*[>)⟩]|[<(⟨]\\s*31\\s*,\\s*7\\s*[>)⟩]|(?:28|124)\\s*\\*?\\s*s\\s*\\+\\s*1\\b|t\\s*\\^\\s*3\\s*\\+\\s*8\\s*\\*\\s*t\\s*-\\s*210)"
+  },
+  "sources": [
+    {
+      "path": "statements/mo-239499.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/statements/mo-239499.lean",
+      "sha256": "62bbc566d469ccd7471035447e12d3c0eb108870f294cba2df9e707cc8bd774d",
+      "bytes": 353,
+      "newFile": false,
+      "branch": "root",
+      "indexed": 1,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.lean",
+      "sha256": "16a8ca428ca9221d91c0afe919b9d0d690c76db28eacad20824c5c34c595732b",
+      "bytes": 3002,
+      "newFile": false,
+      "branch": "R1",
+      "indexed": 7,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.lean",
+      "sha256": "4b24c65749e25e573016d4ea1dfa1b323882a4607e27bbcec52c9a0d5e3b4687",
+      "bytes": 2826,
+      "newFile": false,
+      "branch": "R1",
+      "indexed": 5,
+      "skipped": 0,
+      "credit": [
+        "@Laren-Hagen"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.H1.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.H1.R1.lean",
+      "sha256": "f0d50a639f7daf16e604d376af6078b093f87533c7ac4fc1ba9b87a87e29f075",
+      "bytes": 10277,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/362226"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.lean",
+      "sha256": "9b28de5f4eea25c5d382690577ad40ae59edc4476a214dffbb29b86e3bb1b824",
+      "bytes": 31968,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 25,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/367618"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean",
+      "sha256": "df05a0c636eda89bdf24bac2e921573804bf1c6b47fbcc87c55662ab1de8f79b",
+      "bytes": 22483,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 17,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/370434"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "3a29e459d98186182f7fdaaf6a97a798d6edc13efc08b2976ce960eaed28c9ac",
+      "bytes": 30181,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 15,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/371250"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "b171cb4ce55297a6f4676220e66921ecf02656cba7fda14e6f7f53fe46e8f272",
+      "bytes": 13060,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 4,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/376056"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R1.H1.R1.H2.R2.lean",
+      "sha256": "f3c2dfb2f44065e164888237b4df3567b3602a18863d26ca25fe9df0fd87e999",
+      "bytes": 10402,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 13,
+      "skipped": 0,
+      "credit": [
+        "@kumagi"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "kumagi",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/374890"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.lean",
+      "sha256": "8ff1f20e7bb994e63d1b8910a8c3b65a674b314c28525a8382b5b0afda45632c",
+      "bytes": 18991,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 14,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/362054"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.lean",
+      "sha256": "52562704f25a5f55814d8355af3f226def5dd3a0d514411ad3d56f9c40a62faf",
+      "bytes": 19058,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/364030"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.lean",
+      "sha256": "bc17a96ee1e16bb6f00e8b67a6d10af444445e498453c3369f0e7044b772b20a",
+      "bytes": 30133,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 15,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/367626"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "4459c4f6a180e790b9bf9df496cda7ffd97fa07879eb4ba6be09d997f232a5e5",
+      "bytes": 3806,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 3,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/370496"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "5d03e48f9b85e45dec5219e5a5f7ee50bd6b4d92b86df2849a06b647f6633cbc",
+      "bytes": 12084,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 5,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/373307"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "1bbd50b176aa3b64f5a3f89eafba6608566668644ccfd751336bde442b3f74c4",
+      "bytes": 12483,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/374907"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.lean",
+      "sha256": "371e2ae4f587de41d11e4d49ad38ee02f6585daf6c9312e4b3e482d9449bada4",
+      "bytes": 8079,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/376165"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.lean",
+      "sha256": "f2c1e6022159d0269ebd65f97d3459e9524ba4438be026383fab208e5f7f1311",
+      "bytes": 7029,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 8,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/377187"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.lean",
+      "sha256": "b563fc17a2102361d2adaf5e6bbef23bb3c8be53cc95c09b53aa9a500bd603b1",
+      "bytes": 3822,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/378653"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.lean",
+      "sha256": "39277fd9c754a2884c5d623414528b8318130b45df182eae7c631f43afa6fc80",
+      "bytes": 5337,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/378659"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.lean",
+      "sha256": "6e23aea564c83b49bcc3fc4dc083f770a37cc7ffc5cc2eeefecf03a9c7ce7dc7",
+      "bytes": 6881,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/378662"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.lean",
+      "sha256": "efddd937f1b5ade285688efccec61f41aae1503db7ca50afecb4760ed3fdc040",
+      "bytes": 5709,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/379656"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.lean",
+      "sha256": "1c142c88378d0fbb785b91da57b2333914b36870c3d83be5a726a470b640cde8",
+      "bytes": 6222,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/380480"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.lean",
+      "sha256": "d4cd734fe056a8e2b56a372d8b8787fd61ccc74c86f73798a0ce3aeb4b388f43",
+      "bytes": 3599,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 3,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/370548"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+      "sha256": "b5909c28b8a1e62061185ec7fd24db7fe7432c2efe24115a3a3d2960b33514c2",
+      "bytes": 9731,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 7,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/376000"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.lean",
+      "sha256": "db145d01e088786f7fa59699330a268c42b7267584aabe0da16871c82b5fba7d",
+      "bytes": 10079,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 8,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/376998"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean",
+      "sha256": "b620b44be80d5ea374751f03e38f50b4b2486ea317dd91485c0d3c9ab9f60e26",
+      "bytes": 14496,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/378389"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.lean",
+      "sha256": "fb55d38a6c0a76c3786c1bc13de374cf2e619da8396885f8596a97cdadc6fdaa",
+      "bytes": 1228,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 5,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/379433"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+      "sha256": "245451457e7b839a0266419b695558e31c6f519a048df3653ede17a07d804729",
+      "bytes": 4325,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/379436"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+      "sha256": "313d930fe02143def0b157f994cb651ec45b3a77dcb14b75f001dece0062b46d",
+      "bytes": 5313,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/379439"
+    },
+    {
+      "path": "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H4.R1.lean",
+      "sha256": "1c2ecf73314495beb685a4c272781413f13d46e2718ca58bb3b462cc9aff576b",
+      "bytes": 5136,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 6,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/379444"
+    },
+    {
+      "path": "reductions/mo-239499.R2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.lean",
+      "sha256": "2cc77e0668c296fdcd6de41f1694469022cba84ac4b362e67ebe9844aacb5682",
+      "bytes": 10187,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 11,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.lean",
+      "sha256": "a8257f23d3606fc70a3798fa306508e1f69db922ddea2b8037c87c23f198dc8f",
+      "bytes": 4154,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 4,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R1.lean",
+      "sha256": "faf520b1a9903717a04347859cfeec13f6efb98d373920d91acba3a34c23798d",
+      "bytes": 6014,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 7,
+      "skipped": 0,
+      "credit": [
+        "@LudovicTuncay"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R1.H1.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R1.H1.R1.lean",
+      "sha256": "b3b461498fa75bab37607c3477c01e2dffbd87216226c6f748b167480fc271c4",
+      "bytes": 1036,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 3,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "derek1403",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/351539"
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R2.lean",
+      "sha256": "bb867f7ed483febbc37c4d62111895b3e012fa5dedd8808a93f674ee2221e6d8",
+      "bytes": 9886,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@Alienchisel"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.lean",
+      "sha256": "bda17fb291f055673b5e6a6c5029938054013d72a9e13dc152a977305dec9339",
+      "bytes": 1990,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 5,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.lean",
+      "sha256": "11270d3c494d42691b6623ba38de0da5904e83cb848cd0ad4fd4b74d447b7acb",
+      "bytes": 2012,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 5,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H4.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H4.R1.lean",
+      "sha256": "e519fe36daba1d0539d7a0af63595e721fe3b77094aa4d5e8389097d451adccb",
+      "bytes": 1022,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 3,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "walterreade",
+      "link": "https://lefttosolve.com/r/134115#reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H4.R1.lean"
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R2.lean",
+      "sha256": "d4e34360af6d12909957918a058572f1112cced83ed88160090102e38568afc5",
+      "bytes": 8369,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 10,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R2.lean",
+      "sha256": "8d8028c466196870420c087b1351bdb63d98fc2064b67664c320baa6267a381d",
+      "bytes": 16716,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/362057"
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R2.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R2.H2.R1.lean",
+      "sha256": "e6535d558425b7a496493f8784f5aa57cbc7919846ebfa84d98552241e6bbbef",
+      "bytes": 27177,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 12,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/364031"
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R2.H2.R1.H3.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R2.H2.R1.H3.R1.lean",
+      "sha256": "edd493e13bc8d8ce71b9e13170974ab9132aae386acb20a0e12b044d082f55ce",
+      "bytes": 63416,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 65,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/366647"
+    },
+    {
+      "path": "reductions/mo-239499.R2.H1.R2.H2.R1.H3.R1.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H1.R2.H2.R1.H3.R1.H2.R1.lean",
+      "sha256": "3d520f33dfaaad2517243f10da9843000090ddacf3e73540860b246d0bb69ed2",
+      "bytes": 61719,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 29,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "bigdegenenergy",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/372241"
+    },
+    {
+      "path": "reductions/mo-239499.R2.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R2.H2.R1.lean",
+      "sha256": "f81dfb58bd784f5027cc641e85265b1a312a4cd5dc38ac6ba972ce3270c7671b",
+      "bytes": 6581,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 7,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R3.lean",
+      "sha256": "99c68442fba9088af70517d66e982ec897b836fa8dfb77215997da6dc0087fd4",
+      "bytes": 13182,
+      "newFile": false,
+      "branch": "R3",
+      "indexed": 13,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R3.H1.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R3.H1.R1.lean",
+      "sha256": "5a9858142f8ed15921a00e4997810c12da81f5f3282d9200e3f1dbd7591d0dc7",
+      "bytes": 4750,
+      "newFile": false,
+      "branch": "R3",
+      "indexed": 5,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "reductions/mo-239499.R3.H2.R1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/mo-239499.R3.H2.R1.lean",
+      "sha256": "fdeee3d8488e57dafd63c7cc2c7b2184a3aebb21630467bfd1366749f29e453f",
+      "bytes": 75059,
+      "newFile": true,
+      "branch": "R3",
+      "indexed": 19,
+      "skipped": 0,
+      "credit": [
+        "@TexanJimBo"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      },
+      "author": "TexanJimBo",
+      "link": "https://github.com/lefttosolve2/open-math-agents/pull/263065"
+    },
+    {
+      "path": "proofs/mo-239499.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H1.lean",
+      "sha256": "a4a168aee88c200e1d662942a4e68ae684d1b18c62940a72078cf173d0434957",
+      "bytes": 221,
+      "newFile": false,
+      "branch": "R1",
+      "indexed": 1,
+      "skipped": 0,
+      "credit": [
+        "@Raimo33"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R1.H1.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R1.H1.R1.H1.lean",
+      "sha256": "d93e61eead6aafaecb4e2d1c6811cddaa99a071ae8c2dac0d0e447c2c285fce9",
+      "bytes": 4320,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 9,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+      "sha256": "83ec393667816f5573120d19dff84ed4a7251d76cfb70a82fb73992d65b85863",
+      "bytes": 167154,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 3,
+      "skipped": 253,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "aec8998aef0f97007337f9b8a739dbe9c7e9dfc76f1126357449af282338bac6",
+      "bytes": 105702,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 328,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 4,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "837707d03261588cadb125c8c42a4ab439f9c50514b52a848b60815a1a4944ef",
+      "bytes": 155945,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 420,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H1.lean",
+      "sha256": "8a902c0bc8d83cadaaf055ef87b3c0d7527b1f989e1b1288fac595772f00f77f",
+      "bytes": 39272,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 134,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+      "sha256": "0013c41f308bd904a86b7f2c51761a9aae53da1284f46e83954bb4739ead0c04",
+      "bytes": 155525,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 420,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "36a9266b424de53740f38a3d564d1c92714a478906972d129e014560e3b6b2bb",
+      "bytes": 281786,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 710,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "cbf4b68e8461a1496c65f05ec75b9541c81acb086fc05a5fecda1dad92b38222",
+      "bytes": 355856,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 958,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 23,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "576f7af711274eeb08fb8eea67058cd04865b99ee5d92434be0b7e25b50d89e8",
+      "bytes": 14566,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 81,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+      "sha256": "7e682dde2d77022fd018daf0f8dc94eed40c1c1c53cc8230b6c6ab9d1941eb5e",
+      "bytes": 918,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 1,
+      "skipped": 0,
+      "credit": [
+        "@Stewasev"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "sha256": "8825aea47b2a0ebc392246bf9adf9095059e0a21d32c0c756dfc4011cd20a0d4",
+      "bytes": 2907,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 2,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.lean",
+      "sha256": "c0153d65352a93f9da85e40b901c81122cb67fdc0339f23050219cea7c88c6c7",
+      "bytes": 164860,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 361,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 28,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2.lean",
+      "sha256": "3143e01563178a62cbbb3f2ac0abe49ace69b38b0ad4699604a0b81add10a807",
+      "bytes": 127411,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 249,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 55,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.lean",
+      "sha256": "1f6f4c1479f9550833b958f622cc37a1a7b9ae29d35aecc2a938f0c98a1d3998",
+      "bytes": 139357,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 261,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 71,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H1.lean",
+      "sha256": "019db7b290a5871bccd6ce89ce692b5287f69b07c806187ef68a7db454e59ef5",
+      "bytes": 107108,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 193,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 40,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.lean",
+      "sha256": "606e7537491222d50e17d1c6539468f4ee3b15529ae0aff21542e44191e88230",
+      "bytes": 83665,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 94,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 40,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.lean",
+      "sha256": "1f33833d5e3bc69d82e4edc19983441c36771eff68812814694373542ab90383",
+      "bytes": 99349,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 143,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 50,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.lean",
+      "sha256": "4cdcb00fdd323aac27d84bfe7209a0d543b3d5626c2042304dc2cd14b47a0868",
+      "bytes": 99684,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 139,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 53,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H4.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H4.lean",
+      "sha256": "ef25046fc15dc825525df17ded9290e63b1cd94c1eef1691a7c32b1ba006667e",
+      "bytes": 113453,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 173,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 61,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1.lean",
+      "sha256": "6ee123b569c85126428b1fdc38645d95c55bd48c232fa364f5155e37805abd29",
+      "bytes": 73574,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 64,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 34,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H2.lean",
+      "sha256": "d540ecdb877f4bd80c0f3ec16c908a46461a339f97fcabe6f0b7564cc4f8a5ce",
+      "bytes": 115456,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 195,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 48,
+        "field": 0,
+        "constants": 4,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H3.lean",
+      "sha256": "3a6a2298e7d512749c301aa2ba6b90b0424cf99e4f9a9b5dff8c8c8a7ca6d560",
+      "bytes": 162059,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 328,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 88,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.lean",
+      "sha256": "7bc0ed7a0fa73ae4de28af183131ad0ed05f9e57e3808c594859b1d78f575bca",
+      "bytes": 173245,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 355,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 83,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H1.lean",
+      "sha256": "02d5833dd9e4c011813e9efc70d901b3b448cadab263d67ea2530ab2d578c9eb",
+      "bytes": 192744,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 326,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 157,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.lean",
+      "sha256": "33651fc23a893fe952b668a31b665935cbd5f9e5e71670f0eb456188617471b5",
+      "bytes": 180277,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 294,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 132,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H3.lean",
+      "sha256": "397a0d1db44933fe1f9ee9d66598efec3d5db23165b16fdacc7b546926211ac8",
+      "bytes": 194075,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 324,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 145,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.lean",
+      "sha256": "329d82e3ce4c93cbc8c729e4b1ea9479df6f2f9cd82449ff2ae183e089f51922",
+      "bytes": 159348,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 254,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 118,
+        "field": 0,
+        "constants": 6,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.lean",
+      "sha256": "48befaa3ca9df3b5e26cb846f23efbe1dab5b8100917813d710b243fbf912b71",
+      "bytes": 150283,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 261,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 101,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H1.lean",
+      "sha256": "d22f800e0cbc3423a68e29bd603290b7b3c1efcb8409985e2dbde085709c70c0",
+      "bytes": 281786,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 710,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "sha256": "d2c21c0b4c901870d1f43cd83252eae6a3021f744a79cafc24a3fd3f50f6f945",
+      "bytes": 4437,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 10,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "07036a2546f53214758a3befc1d152d59f3c6139946c04b419177ef702b0ec4e",
+      "bytes": 143801,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 99,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.lean",
+      "sha256": "d258c12ec6e6754ac31d07bbf6d50889525e91fb8d89c2454c6715d8ffa1cd1f",
+      "bytes": 15377,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 35,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+      "sha256": "47c7c2e1cc333d3e20430b02c3ef2e677e9504cc1c84c0f51ef0071dd2944851",
+      "bytes": 183009,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 504,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+      "sha256": "e906b7b12cb6eaecfac15601bb1e12f87ad4d07040815bb0770cd188f4f5285f",
+      "bytes": 191632,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 0,
+      "skipped": 526,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 22,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H3.lean",
+      "sha256": "d42a74a826e56f246eaa7c4290097009bc7e510a9c0c99327d92922e8b3273b7",
+      "bytes": 164872,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 361,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 28,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "sha256": "4f0974995262bb8b8c7a1fb4141a33403913818db1e6e33d67371bf033454d97",
+      "bytes": 225791,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 487,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 119,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.lean",
+      "sha256": "28ef89fd6c5f830b7551c2399b2a94cbfe3713ebbf6146022a14d429f93ff2ed",
+      "bytes": 107084,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 193,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 40,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.lean",
+      "sha256": "0872568db9f8327bcb215d013b6cd81a54d067bfe93813d5d5292cd5b83c593d",
+      "bytes": 154484,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 256,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 94,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.lean",
+      "sha256": "5e1cfada4223fa8fb31c82db19aebcfa9dae640cd0447508d9fbd2e2b29d9705",
+      "bytes": 157963,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 243,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 96,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+      "sha256": "4bb5cf103e57a4cd63540ce225406e113fdabf2fb1fecc15f8aed85664ff4236",
+      "bytes": 73514,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 64,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 34,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.lean",
+      "sha256": "18dd1969cd2406c90176230fce2524a3573298a2ac869aeedbf4da8ad81643b1",
+      "bytes": 115396,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 195,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 48,
+        "field": 0,
+        "constants": 4,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.lean",
+      "sha256": "67815f32d4bb3d510df83a2db135abe4e585724b3195bd9490f74f519401ac99",
+      "bytes": 161999,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 328,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 88,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H4.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H4.lean",
+      "sha256": "a08203b29bf45be228073b02e58a5c302fd12716a3aae02538c31ef1b4d1c725",
+      "bytes": 173185,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 44,
+      "skipped": 355,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 106,
+        "primality": 83,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R1.H2.R2.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R1.H2.R2.H3.lean",
+      "sha256": "f600db75ea4cf0d61c5375af18889c21c7b0e7435736d74f8fe46683bbbd4241",
+      "bytes": 5319,
+      "newFile": true,
+      "branch": "R1",
+      "indexed": 17,
+      "skipped": 0,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H1.lean",
+      "sha256": "aa65bdb5c7499d2bdc57df6d29f6931e8440b04a25acb92e7d48d2a11f25afa2",
+      "bytes": 39436,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 2,
+      "skipped": 181,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R1.H1.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R1.H1.R1.H2.lean",
+      "sha256": "c83a002a9bc0d3ed5d11739081a33ceb72bcbc619c46bf51f5a44559322685ca",
+      "bytes": 309,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 1,
+      "skipped": 0,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H1.lean",
+      "sha256": "fc5e71947f623b8a21c011afd7232be19e464111922a74d8bf7b9e6bf399225a",
+      "bytes": 272403,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 987,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 6,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H2.lean",
+      "sha256": "c67ad08cf60c4e3045a672e721a66e77a1782d4e04d501334d5f47294a0f3ccf",
+      "bytes": 474451,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 1608,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 4,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H3.lean",
+      "sha256": "2bc09a45759712f9720efa2d1232b7bdf5c0c15f20f22297aa7c52beb65ef318",
+      "bytes": 435086,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 1361,
+      "credit": [],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 20,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H1.lean",
+      "sha256": "40293b9149c0550728dc437a890f0c44fadf152e469ca20f8c338d1fa862fefa",
+      "bytes": 518737,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 372,
+      "credit": [],
+      "hit": {
+        "curve": 27,
+        "primality": 0,
+        "field": 12,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H2.lean",
+      "sha256": "3bd6414ea496f0c173f257a6f0b89e9b5eb128aefb2d994ec9f9a55011f6ec36",
+      "bytes": 515408,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 378,
+      "credit": [],
+      "hit": {
+        "curve": 28,
+        "primality": 0,
+        "field": 12,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H3.lean",
+      "sha256": "6ba1cd8e0deddfb022297abc5c2ce59adf1941bed91274625b7275e0c5ecde8b",
+      "bytes": 160481,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 14,
+      "skipped": 374,
+      "credit": [],
+      "hit": {
+        "curve": 75,
+        "primality": 195,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H1.lean",
+      "sha256": "78afc74ca7d3eedaf800cc4b45562f28dfa53dafbc180ae453d4c60bcd88d10b",
+      "bytes": 515557,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 185,
+      "credit": [],
+      "hit": {
+        "curve": 25,
+        "primality": 0,
+        "field": 4,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H2.lean",
+      "sha256": "20caed1c8a619b336724147d1c1743d26be8443e573dfe06ab5d99aef0cad614",
+      "bytes": 81268,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 180,
+      "credit": [],
+      "hit": {
+        "curve": 25,
+        "primality": 0,
+        "field": 4,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H3.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H3.lean",
+      "sha256": "0d93418e22646f4a5a2e2f8e7d7acf7b725b9f044086d29101285f1ac9193e5f",
+      "bytes": 388546,
+      "newFile": false,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 200,
+      "credit": [],
+      "hit": {
+        "curve": 25,
+        "primality": 0,
+        "field": 4,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R2.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R2.H1.lean",
+      "sha256": "6456e56450aa98e165bf906ff28bd8bf510ed43c3e40707a0f103cf61c07b154",
+      "bytes": 101550,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 261,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R2.H2.R1.H2.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R2.H2.R1.H2.lean",
+      "sha256": "a2437b30f4d56cb668ebb4fec977c83b29c1fad1b8dd193c97339cb739f50b65",
+      "bytes": 54521,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 146,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    },
+    {
+      "path": "proofs/mo-239499.R2.H1.R2.H2.R1.H3.R1.H1.lean",
+      "source": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/mo-239499.R2.H1.R2.H2.R1.H3.R1.H1.lean",
+      "sha256": "f37e2003e2ab21be4c69f71b4960ea650d24dd213f202e9f77db470d065912e4",
+      "bytes": 114159,
+      "newFile": true,
+      "branch": "R2",
+      "indexed": 0,
+      "skipped": 284,
+      "credit": [
+        "@bigdegenenergy"
+      ],
+      "hit": {
+        "curve": 0,
+        "primality": 0,
+        "field": 0,
+        "constants": 0,
+        "pair": 0
+      }
+    }
+  ]
+}
