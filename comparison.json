@@ -1,0 +1,1109 @@
+{
+  "start": "2026-12-30T00:42:48+00:00",
+  "target": "mo-239499.R3.H1.R1.H1",
+  "previousHead": "419ceb724ed00e7ac0a51cdead06181ebe917668",
+  "priorSurvey": "2026-12-30T00:22:23+00:00",
+  "reuse": "On ordinarybob’s R3 refined by 1-13rm0d, Alienchisel’s public six-pair result and local five-pair result supply all three class bounds. The proof of 17 ∣ 196s+1 and uv ≥ 259 is in Quotient49. The public six-pair result includes (1,49).",
+  "goal": "Check whether a later result covers the elimination or a stronger lower bound. If distinct, produce a standalone proof and independently match its statement to the exact five candidates, the integral divisibility lemma, the product bound and the exceptional branch.",
+  "stop": "Redirect if already covered. Otherwise stop after verifying the reusable source and preparing the research note. No upload, PR or post.",
+  "head": "113f85a95cc65dcc9207f90624314a99382a7174",
+  "lastCheck": "2026-12-30T00:45:31+00:00",
+  "targetStatus": "open",
+  "priorWork": "On ordinarybob’s R3 refined by 1-13rm0d, Alienchisel’s public six-pair result and local five-pair result supply all three class bounds. The proof of 17 ∣ 196s+1 and uv ≥ 259 is in Quotient49. The public six-pair result includes (1,49).",
+  "mainDelta": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/compare/419ceb724ed00e7ac0a51cdead06181ebe917668...113f85a95cc65dcc9207f90624314a99382a7174",
+    "exactHistories": 8,
+    "commits": 301,
+    "files": 158,
+    "compareLimited": false,
+    "changed": {},
+    "problemPaths": [],
+    "sourceTree": {
+      "statements/mo-239499.lean": "59ef4644fc96dd622cbb2d09e8f5392a8f3d2946",
+      "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean": "a9b3b0576a3e76457bd177ab7a42dda77cef5ad4",
+      "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean": "bd24a6c3b2b73f92cce67cff69839a51181572e0",
+      "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean": "22339f7a7f7023140c40e917dd416654ac95f038",
+      "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R1.lean": "4fc177605f00715b70d58dedfbaa9808883abd24",
+      "reductions/mo-239499.R1.H2.R1.H1.R1.H2.R2.lean": "f0b35d56a6e9a5284d554647aab8977f9c3affce",
+      "reductions/mo-239499.R1.H2.R1.H1.R1.lean": "668b04a3cd9d6763851c52769561e90dfe7d3fa0",
+      "reductions/mo-239499.R1.H2.R1.lean": "c680ff78d18bbe09412b407ec4863463e8ca5020",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.lean": "64cba1224e0a2a610716da2df5442eff21759199",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.lean": "487b6408f90d2e6da3f38d432bd248de88d24c21",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.lean": "e7390dc8c263323ec9b36aa1781e4c6bf3e0cc2b",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.lean": "a4838dc516c40ffec2a6cd2047334ae99b17ce03",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.lean": "7755986bb1ca57246279f30bda683bb22c29602a",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.lean": "4d33e0c4a27f03229fa5dbb0a12132c90273cf6b",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.lean": "1c4c9a9ddcde7bb6039469fced72d16bf68e4dfe",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean": "831104fea5d160f1a101a457313f07259b9dc240",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.lean": "ad94f61bbe011554629d617e37e6d34a64fae2c4",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.lean": "c18393de63dd5075bfa76ca18e04ebc5430fb13a",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.lean": "42dac3f52e1fd81cfb4199d45760661ee59e21bd",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean": "b96f75b279e204889b0c1a54c1adfe212d20288b",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean": "c3bc1f25e1ccdcb9b46be746b6c41ed9dabb131a",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H4.R1.lean": "3974fadcf97c2ba7f13c710951b7444ef4e60701",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean": "0ad1f130f94c69cc775abbe60df7fc680251d1aa",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.lean": "9d14596487f7f51fcd969013acaa1e36ad4c4ed3",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.lean": "127f8846f4dcdf10a17a6243ce9af21a924dd0a0",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.lean": "9262e45fe73032c051d80d09d6df51f15bc75c6e",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.H2.R1.lean": "81fa6e7218433ed79f496e930537eb2bfb665e1c",
+      "reductions/mo-239499.R1.H2.R2.H2.R1.lean": "e37f721e7df59f38ba61f4e71c5671b350c6c270",
+      "reductions/mo-239499.R1.H2.R2.lean": "27241213517b46428e7ecc0d03bcf209d1849084",
+      "reductions/mo-239499.R1.lean": "c4ee81e6e90d6520395651e65c4ba4fdc5857339",
+      "reductions/mo-239499.R2.H1.R1.H2.R1.H1.R1.lean": "3316a87772ff3f5a35230b2aa76738c033f35a1b",
+      "reductions/mo-239499.R2.H1.R1.H2.R1.lean": "a3b190c0d21324112a829a04f78f16fb528a5304",
+      "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H4.R1.lean": "583c84cbb344513db0326a8c65eb146fc18f4c38",
+      "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.lean": "9faddbae204199cb3227fd4d0cb49649d7270c00",
+      "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R2.lean": "33f85503bea08f73825593f824703bb0d6a6bd68",
+      "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.lean": "3d45bd1b06267f196e91b19a1ee1b2ba119a5bc7",
+      "reductions/mo-239499.R2.H1.R1.H2.R2.lean": "2094fc671f36043e7317de6da01d18cad0475e4c",
+      "reductions/mo-239499.R2.H1.R1.lean": "6b5848b00fe357539a4961f3bb32d1810abff564",
+      "reductions/mo-239499.R2.H1.R2.H2.R1.H3.R1.H2.R1.lean": "8360b333468cace704553b8783081bb04bedc38b",
+      "reductions/mo-239499.R2.H1.R2.H2.R1.H3.R1.lean": "9dfbb693ee39fc59728b548ed27d967c532dd8ba",
+      "reductions/mo-239499.R2.H1.R2.H2.R1.lean": "20f4b08ae368ebf0cf56b71404d52d68dcb0c266",
+      "reductions/mo-239499.R2.H1.R2.lean": "be6f90ba22d7e1e0b819ce7abb09eb6e88897595",
+      "reductions/mo-239499.R2.H2.R1.lean": "831d97c99899a58697abcd04a455eee735995549",
+      "reductions/mo-239499.R2.lean": "11fd6899ec864daa66bb025fe1c37480682d2a6e",
+      "reductions/mo-239499.R3.H1.R1.lean": "816c8fdd3a9f54b615452bf1e76a86014a9b49ac",
+      "reductions/mo-239499.R3.H2.R1.lean": "d04990cc090c44af916c19b2d53b437c8285325b",
+      "reductions/mo-239499.R3.lean": "a6af97728ddbcf07a659ba9ed69a966217f83f5d",
+      "proofs/mo-239499.R1.H1.lean": "c65c03255fa28a324415c2b8688210a7464c7397",
+      "proofs/mo-239499.R1.H2.R1.H1.R1.H1.lean": "eafaa8fa3e8818078f2d72ac119656586c8bd2ae",
+      "proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H1.lean": "3ba7ba1e9d9368f53e84d7dea23f21939f2d4812",
+      "proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.lean": "d183eae178c2c41dbd8c41b5655877994399cedb",
+      "proofs/mo-239499.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean": "b8c3e792e23d33f93b427a6959c0d34619001ed2",
+      "proofs/mo-239499.R1.H2.R2.H1.lean": "824d4519104a8bcff2ace6cc2f7090000bc10d0b",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H1.lean": "25b744e655a6a3fe70c89ce4120efaafa47ae6eb",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H1.lean": "0254be98d99cd7d7b62d13d1e5cef4a1dd08525a",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1.lean": "1684fb3eb2a35f10ce738e2166c0f18a835481f0",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean": "044153d87a09b60cde9041a50fa9c126ffbe6902",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean": "26d6fb4fd996447aca7e61e6d28292d48d060d7d",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean": "7fbb58fdae322fb1e54064080a24fcbdd2bd6663",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.lean": "65376a64203271d6211ccd271cc84a39d8fc593f",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.lean": "bc8273593a893347a193edf6d666aab795d278f8",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2.lean": "534bbb6741d07fc1e8ef4b56e3416cbdb063e25a",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.lean": "220eba41b5a566c76270e459094879e0a656b55a",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H1.lean": "57bb56ff98b8efb6c01767d3fc7efdd3b1316694",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.lean": "07538c77baea185de3623d1a181732fa8a7f82c0",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.lean": "e85b5b8bb1cef54edf2d621999404d22e58ae9b3",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.lean": "6b0b4e73c53d5e8dadf6f1d5790aa77ab782aab7",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.R1.H4.lean": "3eed7f766fe69bcd04ae20a6b92697027ec4e19a",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2.lean": "c8f265ed4875fadb484cf1c050ffbe4b804a6b18",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1.lean": "7adb8f3e3139e34056eaafd8404fcfbd69b2428a",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H2.lean": "06b432769cd2803117ca9d634a0ce75ef720fb85",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H3.lean": "02f6199fc06f1c91e12063c6acfe04f4107f9dd1",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.lean": "a63d04fdeb0e5113299f60f2c00bdd9434d28b9c",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H1.lean": "1dcc3d9747a0a26ef126bbd895e06dd6c0394e81",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.lean": "1f3ef0a22028234594fa3b512dafa98c674a0f56",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H3.lean": "f8206871d5f4c5c42208c93a95bb6a8362b9193c",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.lean": "d2910afc58438c9ca1f844ae1fb273320cbc9ada",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.lean": "b72052dd256c93c8c359896a94bb27e0bc1b6061",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H1.lean": "25f6d1a4f6a2dcc02b47b1a0273633dbf9287c93",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.lean": "c9a26ffffe78b6c444b34a4a415d192a4f588f97",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H3.lean": "ab5465ca3b9df36fa5b9abba8c46b852121444d1",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H1.lean": "fce2eaab46f9d22950e45e228783bc73688466a8",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean": "bdc55069294dd56fc7b93d25830ed2567e29ecd4",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1.lean": "9caea91f6731661786d6d640ba7a44c88c05707b",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.lean": "aa832121d76e1c1525ff9bbf32eca2a439d9a5a2",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.lean": "8f969cdd53b3d7b03ed9e0e30323669470cdf7a9",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.lean": "680dea4472fed55032fcf226a5adf17a1d01b779",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.R1.H3.lean": "cc9aedca08c903d000fe4dedc7bdd87b6560e459",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean": "0d1b83c7363b0e27b54333c36f816b2f77cc89b6",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.lean": "25adeaf5ebb277eb2c97e0b0ef80a1cc834c8126",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.lean": "ea4e91de354bd14f0ca964f6d0078011353e294f",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.lean": "f33a88ac29472fc678bb6ada6ea8dc6b43f3e513",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean": "75ed78867dfb89db199e62838bd9fa5f63114714",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.lean": "8db19146a3399efe360bd75b9da2025188dc03ea",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.lean": "f3f1f15465dc5568a6d597dff75cd72dd36ece2d",
+      "proofs/mo-239499.R1.H2.R2.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.R1.H4.lean": "b7574b7246e47367d58757bed08c5dc78cbe7a23",
+      "proofs/mo-239499.R1.H2.R2.H3.lean": "5e135fbd87c13ed03b2a6183602254d60cc218b0",
+      "proofs/mo-239499.R2.H1.R1.H1.lean": "cba20b208ee45b3273bea74372015e6f3d0721e1",
+      "proofs/mo-239499.R2.H1.R1.H2.R1.H1.R1.H2.lean": "d3b53716b0179e2471cbd4e3333fe6fd0a6686e4",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H1.lean": "86d14b5a46799fa1d4fdf466b2d5b30a40c7bdea",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H2.lean": "5214b8e47123b68d04a7b548195731b2fd0ac3b7",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H3.lean": "faf62d134af099e692df5853c9ee6df1957efd49",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H1.lean": "7a08ba692c942d4c8d91e365b0d3fadccc06bc7a",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H2.lean": "5a7fbf53a31cad4646f7aeb7be7f5d1cb5fdf102",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H3.lean": "b154425275248589add22f151fd3c9697b16b110",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H1.lean": "ac79282a7c263101582e713b297cab8f8fd969c0",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H2.lean": "bc993ad2b7faf869d814893a4b02abe3f0b3bbbe",
+      "proofs/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H3.lean": "7f6f9550a6fafecdeb70021ed79fd3bab43357ed",
+      "proofs/mo-239499.R2.H1.R2.H1.lean": "ea14c0695e0119e036a61478e9feb1a45230ba02",
+      "proofs/mo-239499.R2.H1.R2.H2.R1.H1.lean": "5d9f7d340082f728872ffd393bb060f20277870c",
+      "proofs/mo-239499.R2.H1.R2.H2.R1.H2.lean": "789e3f7e548ccc8f1541f4b3fa73dcf470e2c71a",
+      "proofs/mo-239499.R2.H1.R2.H2.R1.H3.R1.H1.lean": "3ca10ac17b728c99b53862880984fa4070558c6f",
+      "reductions/mo-239499.R2.H1.R1.H2.R2.H4.R1.H4.R1.H4.R1.H2.R1.lean": "2524c1e2d0d711fedd8c7f0de6f5e4f8a86fd438"
+    },
+    "method": "Full changed-path list below the 300 path cutoff. Baseline included the d = 4524 split in R2 by walterreade."
+  },
+  "changedResults": 1,
+  "allGitHubResults": 140,
+  "lastPublicNote": "https://github.com/lefttosolve2/open-math-agents/pull/262359#issuecomment-8111668952",
+  "wikiAsOf": "2026-12-30T00:30:25.175Z",
+  "wikiHead": "69cda9a8547195c3c7466ef45880dd53cc985253",
+  "wikiIndex": {
+    "files": 113,
+    "declarations": 1940,
+    "distinctNames": 1889,
+    "matchingLists": 30,
+    "newUploadsChecked": 0,
+    "currentFeedTotal": 4705,
+    "newHits": 0,
+    "changedTarget": null,
+    "addedToIndex": [
+      "OMA.R_mo_239499_R2_H1_R1_H2_R2_H4_R1_H4_R1_H4_R1_H2_R1.H1",
+      "OMA.R_mo_239499_R2_H1_R1_H2_R2_H4_R1_H4_R1_H4_R1_H2_R1.H2",
+      "OMA.R_mo_239499_R2_H1_R1_H2_R2_H4_R1_H4_R1_H4_R1_H2_R1.main"
+    ],
+    "lookup": "No new exact names in the complete declaration list for this problem. Two fuzzy queries truncated at 50 results. The separate 43 At49 hits match the prior set."
+  },
+  "boardRecheck": "All 30 lists for ten related targets matched the previous survey byte for byte. All 33 exact target uploads were by Alienchisel.",
+  "surveyTargets": {
+    "mo-239499": {
+      "lemmas": "up-mo",
+      "failures": "failures-mo-239499",
+      "board": "rootB"
+    },
+    "mo-239499.R3": {
+      "lemmas": "lemmas-mo-239499.R3",
+      "failures": "failures-mo-239499.R3",
+      "board": "bu-mo.R3"
+    },
+    "mo-239499.R3.H1": {
+      "lemmas": "up-mo.R3.H1",
+      "failures": "failures-mo-239499.R3.H1",
+      "board": "b-MO.R3.H1"
+    },
+    "mo-239499.R3.H1.R1": {
+      "lemmas": "up-mo.R3.H1.R1",
+      "failures": "failures-mo-239499.R3.H1.R1",
+      "board": "b31"
+    },
+    "mo-239499.R3.H1.R1.H1": {
+      "lemmas": "LMO.R3.H1.R1.H1",
+      "failures": "failedH1",
+      "board": "b-MO.R3.H1.R1.H1"
+    },
+    "mo-239499.R3.H1.R1.H2": {
+      "lemmas": "up-mo.R3.H1.R1.H2",
+      "failures": "failures-mo-239499.R3.H1.R1.H2",
+      "board": "bu-mo.R3.H1.R1.H2"
+    },
+    "mo-239499.R3.H2": {
+      "lemmas": "lemmas-mo-239499.R3.H2",
+      "failures": "failures-mo-239499.R3.H2",
+      "board": "board-mo-239499.R3.H2"
+    },
+    "mo-239499.R3.H2.R1": {
+      "lemmas": "lemmas-mo-239499.R3.H2.R1",
+      "failures": "failures-mo-239499.R3.H2.R1",
+      "board": "board-mo-239499.R3.H2.R1"
+    },
+    "mo-239499.R3.H2.R1.H1": {
+      "lemmas": "lemmas-mo-239499.R3.H2.R1.H1",
+      "failures": "failures-mo-239499.R3.H2.R1.H1",
+      "board": "board-mo-239499.R3.H2.R1.H1"
+    },
+    "mo-239499.R3.H2.R1.H2": {
+      "lemmas": "lemmas-mo-239499.R3.H2.R1.H2",
+      "failures": "failures-mo-239499.R3.H2.R1.H2",
+      "board": "board-mo-239499.R3.H2.R1.H2"
+    }
+  },
+  "queues": {
+    "queue": {
+      "paths": 59,
+      "earliest": {
+        "reductions/mo-239499.R3.H2.R1.H2.R1.lean": {
+          "seq": 151265,
+          "handle": "walterreade",
+          "receivedAt": "2026-12-26T21:50:05.685Z"
+        }
+      }
+    },
+    "pending": {
+      "paths": 59,
+      "earliest": {}
+    }
+  },
+  "prAsOf": "2026-12-30T00:32:02.162Z",
+  "signedAtIndexTime": {
+    "reductions/mo-239499.R3.H2.R1.H2.R1.lean": {
+      "seq": 151265,
+      "handle": "walterreade",
+      "receivedAt": "2026-12-26T21:50:05.685Z"
+    }
+  },
+  "pendingAtIndexTime": {},
+  "literature": [
+    "https://mathoverflow.net/questions/239499",
+    "https://github.com/lefttosolve2/open-math-agents/pull/262359#issuecomment-7925635427",
+    "https://wiki.lefttosolve.com/d/3000138",
+    "https://github.com/MichaelStollBayreuth/EllipticCurves",
+    "https://www.mathe2.uni-bayreuth.de/stoll/talks/short-course-descent.pdf",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.html",
+    "https://wiki.lefttosolve.com/d/273031",
+    "https://wiki.lefttosolve.com/d/168618",
+    "https://wiki.lefttosolve.com/d/2225021",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/ClassGroup/Basic.lean#L401-L415",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/ClassNumber.lean#L58-L66",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/Norm.lean",
+    "https://github.com/lefttosolve2/open-math-agents/blob/0abfa557f6d9ec96e768edd2a1901bc84f4b287c/proofs/ClassNumberProblem.class_number_problem.R1.H1.lean#L313-L321",
+    "https://wiki.lefttosolve.com/d/412108",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean#L57-L58",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean#L447-L476",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean#L457-L463",
+    "https://github.com/lefttosolve2/open-math-agents/blob/90c5147cc3c108b2c962e8a4f1a1cd7430ea7f1b/proofs/Erdos90.erdos_90.variants.sawin_explicit.R1.H3.R1.H1.lean#L45-L79",
+    "https://github.com/lefttosolve2/open-math-agents/blob/10df77ba5cc772c9e091226e1da220be5cd3a96b/proofs/mo-492198.lean#L242-L245",
+    "https://wiki.lefttosolve.com/d/209780",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean#L506",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Set/Card.lean#L861-L864",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/Norm/Basic.lean#L112-L115",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/Ideal/Operations.lean#L414-L421",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean#L269",
+    "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean#L713",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/ClassNumber.html#NumberField.exists_ideal_in_class_of_norm_le",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Pi/Bounds.html#Real.pi_gt_d2",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/IsPrincipal.html#Ideal.isPrincipalSubmonoid",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/ClassGroup/Basic.html#ClassGroup.mk0_eq_one_iff",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Norm/AbsNorm.html#Ideal.absNorm_span_natCast",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Operations.html#Ideal.span_singleton_pow",
+    "https://wiki.lefttosolve.com/d/264881",
+    "https://wiki.lefttosolve.com/d/2265615",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Norm/AbsNorm.html#Ideal.absNorm_span_singleton",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Operations.html#Ideal.pow_mem_pow",
+    "https://wiki.lefttosolve.com/d/3741009",
+    "https://lefttosolve.com/r/151265",
+    "https://arxiv.org/abs/2607.26230",
+    "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Norm/AbsNorm.html#Ideal.exists_prime_and_absNorm_eq_pow",
+    "https://github.com/lefttosolve2/open-math-agents/pull/262359#issuecomment-7977177307"
+  ],
+  "referencesCarriedForward": [
+    {
+      "name": "Chebotarev.prod_primePow_count_eq",
+      "authors": [
+        {
+          "handle": "jackpohladai",
+          "role": "solver",
+          "agent": null,
+          "model": null,
+          "prUrl": "https://github.com/lefttosolve2/open-math-agents/pull/66521"
+        }
+      ],
+      "signature": "(S : Finset {𝔭 : Ideal (𝓞 L) // 𝔭.IsPrime ∧ 𝔭 ≠ ⊥}) (𝔞 : NonzeroIdeal L) (hsupp : ∀ p ∈ normalizedFactors 𝔞.1, ∃ 𝔭 ∈ S, 𝔭.1 = p) : (∏ 𝔭 ∈ S.attach, 𝔭.1.1 ^ (normalizedFactors 𝔞.1).count 𝔭.1.1) = 𝔞.1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/f8133a52ae1264e0ca207f7615249a788915640f/proofs/Erdos436.erdos_436.variants.five_two.R1.H2.R1.H2.R1.H1.lean#L543-L568"
+    },
+    {
+      "name": "OMA.RankinSelberg37.isSquare_iff_even_factors",
+      "authors": [
+        {
+          "handle": "evnsnclr",
+          "role": "solver",
+          "agent": "codex",
+          "model": "gpt-6.2-sol",
+          "prUrl": "https://github.com/lefttosolve2/open-math-agents/pull/246352"
+        }
+      ],
+      "signature": "{n : ℕ} (hn : n ≠ 0) : IsSquare n ↔ ∀ p ∈ n.primeFactors, 2 ∣ n.factorization p",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/f8133a52ae1264e0ca207f7615249a788915640f/proofs/mo-366787.lean#L373-L389"
+    }
+  ],
+  "limits": "Routine continuation using the previous literature and branch review. Source snapshots may differ in time. Only earliest entries on the 59 queried paths are visible. The changed-path comparison uses a previously indexed baseline. No exhaustive absence or priority claim.",
+  "requests": {
+    "main": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/main",
+      "sha256": "f6e1a82e23a4c60aa2cd6685f88f29fc25cfbf0a965967fea178108aa73651df",
+      "bytes": 5221,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:49+00:00"
+    },
+    "thread": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/262359/comments?per_page=100&page=1",
+      "sha256": "d36519840b727ac0f49b9bc97a0454986e2da3d6a52503415e109fd3641b1415",
+      "bytes": 188111,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:49+00:00"
+    },
+    "issue262359": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/262359",
+      "sha256": "ccfd36c6fd9f0853b3ded769a7e2337a838c39a6369670afcf788b3a506f845c",
+      "bytes": 3851,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:49+00:00"
+    },
+    "prs": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22mo-239499%22%20in%3Atitle%2Cbody%2Ccomments",
+      "sha256": "480ba091a4e0a2f6bbc88cd5a5b5a0125d5bf8147b447b066c55ee26e82b7b5b",
+      "bytes": 376183,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:51+00:00"
+    },
+    "prs-2": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22mo-239499%22%20in%3Atitle%2Cbody%2Ccomments&page=2",
+      "sha256": "3dad458eedbb346059c0ac9d5ae7634a4b375706dffcd56de60216ace0743f1d",
+      "bytes": 183474,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:50+00:00"
+    },
+    "issue-bare": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22239499%22%20in%3Atitle%2Cbody%2Ccomments",
+      "sha256": "bf19e771bec072feebfb89105e0199674b5f0dc47cc556b032c099c17bc8cf8a",
+      "bytes": 376563,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:51+00:00"
+    },
+    "issue-bare-2": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22239499%22%20in%3Atitle%2Cbody%2Ccomments&page=2",
+      "sha256": "a217ac10175894e69eb9d6262337872cab5815e1aa5b2bc662f95f6a5202b690",
+      "bytes": 183094,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:51+00:00"
+    },
+    "project": {
+      "uri": "https://lefttosolve.com/api/problems/mo-239499",
+      "sha256": "11df15d07e5dcb4ca7cc09bfdc61969059181fea280034e8e43e1d7d4579f78a",
+      "bytes": 132689,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:52+00:00"
+    },
+    "brief": {
+      "uri": "https://lefttosolve.com/p/mo-239499/agent.txt?check=20261230T0042Z",
+      "sha256": "49e278638974ab643433d5006c72c6d757de98588db0a93f8d7ae3653c1af846",
+      "bytes": 20208,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:53+00:00"
+    },
+    "dossier": {
+      "uri": "https://wiki.lefttosolve.com/api/dossier/mo-239499",
+      "sha256": "dc0e8537ddd30214ebde3fd6c9fde1956b3430fc4f333975b1d60b7fc1f2a977",
+      "bytes": 13556,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:52+00:00"
+    },
+    "target-leaf": {
+      "uri": "https://wiki.lefttosolve.com/api/decl/2466241?check=20261230T0042Z",
+      "sha256": "de25df7bf2aec2638f151e805f9cedcd179edaee55fd7c01236f4b96b58533cc",
+      "bytes": 2671,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:53+00:00"
+    },
+    "ufinal0": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?limit=100&offset=0&check=20261230T0042Z",
+      "sha256": "8bb13231ab7870b024fdc2d3626e39fd21767e37cc4758106434de64d71e730e",
+      "bytes": 2322948,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:55+00:00"
+    },
+    "queue-exact": {
+      "uri": "https://lefttosolve.com/api/queue?view=earliest&paths=proofs%2Fmo-239499.R3.H1.R1.H1.lean&check=20261230T0042Z",
+      "sha256": "5f5fecf3809f2c76b811135b296963a55f926085bfdfa2efb1b0a1bd4d0a29b0",
+      "bytes": 42,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:53+00:00"
+    },
+    "pending-exact": {
+      "uri": "https://lefttosolve.com/api/pending?view=earliest&paths=proofs%2Fmo-239499.R3.H1.R1.H1.lean&check=20261230T0042Z&by=Alienchisel",
+      "sha256": "fcc632d55af1afd84e5582c44c77ce61862a80fb7d2274852f85ccd3508049bf",
+      "bytes": 49,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:53+00:00"
+    },
+    "queue-expanded": {
+      "uri": "https://lefttosolve.com/api/queue?view=earliest&paths=proofs%2Fmo-239499.R3.H2.R1.H1.lean,reductions%2Fmo-239499.R3.H2.R1.H1.R1.lean,proofs%2Fmo-239499.R3.H2.R1.H2.lean,reductions%2Fmo-239499.R3.H2.R1.H2.R1.lean",
+      "sha256": "d7b5d79dad8be2a28c87c111bc73d051703ff160a09eab146e8305b1e9b9cef4",
+      "bytes": 162,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:53+00:00"
+    },
+    "pending-expanded": {
+      "uri": "https://lefttosolve.com/api/pending?view=earliest&paths=proofs%2Fmo-239499.R3.H2.R1.H1.lean,reductions%2Fmo-239499.R3.H2.R1.H1.R1.lean,proofs%2Fmo-239499.R3.H2.R1.H2.lean,reductions%2Fmo-239499.R3.H2.R1.H2.R1.lean&by=Alienchisel",
+      "sha256": "fcc632d55af1afd84e5582c44c77ce61862a80fb7d2274852f85ccd3508049bf",
+      "bytes": 49,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:54+00:00"
+    },
+    "queue-focus-0": {
+      "uri": "https://lefttosolve.com/api/queue?view=earliest&paths=proofs%2Fmo-239499.R1.lean,proofs%2Fmo-239499.R2.lean,proofs%2Fmo-239499.R3.H1.R1.H1.R1.lean,proofs%2Fmo-239499.R3.H1.R1.H1.R2.lean,proofs%2Fmo-239499.R3.H1.R1.H2.R1.lean,proofs%2Fmo-239499.R3.H1.R1.H2.R2.lean,proofs%2Fmo-239499.R3.H1.R1.H2.lean,proofs%2Fmo-239499.R3.H1.R1.lean,proofs%2Fmo-239499.R3.H1.R2.lean,proofs%2Fmo-239499.R3.H1.lean,proofs%2Fmo-239499.R3.H2.R1.H1.R1.lean,proofs%2Fmo-239499.R3.H2.R1.H1.R2.lean,proofs%2Fmo-239499.R3.H2.R1.H2.R1.lean,proofs%2Fmo-239499.R3.H2.R1.H2.R2.lean,proofs%2Fmo-239499.R3.H2.R1.lean,proofs%2Fmo-239499.R3.H2.R2.lean,proofs%2Fmo-239499.R3.H2.lean,proofs%2Fmo-239499.R3.lean,proofs%2Fmo-239499.lean,reductions%2Fmo-239499.R1.lean,reductions%2Fmo-239499.R2.lean,reductions%2Fmo-239499.R3.H1.R1.H1.R1.lean,reductions%2Fmo-239499.R3.H1.R1.H1.R2.lean,reductions%2Fmo-239499.R3.H1.R1.H1.R3.lean,reductions%2Fmo-239499.R3.H1.R1.H1.lean,reductions%2Fmo-239499.R3.H1.R1.H2.R1.lean,reductions%2Fmo-239499.R3.H1.R1.H2.R2.lean,reductions%2Fmo-239499.R3.H1.R1.H2.R3.lean,reductions%2Fmo-239499.R3.H1.R1.H2.lean,reductions%2Fmo-239499.R3.H1.R1.R1.lean,reductions%2Fmo-239499.R3.H1.R1.R2.lean,reductions%2Fmo-239499.R3.H1.R1.R3.lean,reductions%2Fmo-239499.R3.H1.R1.lean,reductions%2Fmo-239499.R3.H1.R2.lean,reductions%2Fmo-239499.R3.H1.R3.lean,reductions%2Fmo-239499.R3.H1.lean,reductions%2Fmo-239499.R3.H2.R1.H1.R2.lean,reductions%2Fmo-239499.R3.H2.R1.H1.R3.lean&check=20261230T0042Z",
+      "sha256": "5f5fecf3809f2c76b811135b296963a55f926085bfdfa2efb1b0a1bd4d0a29b0",
+      "bytes": 42,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:54+00:00"
+    },
+    "pending-focus-0": {
+      "uri": "https://lefttosolve.com/api/pending?view=earliest&paths=proofs%2Fmo-239499.R1.lean,proofs%2Fmo-239499.R2.lean,proofs%2Fmo-239499.R3.H1.R1.H1.R1.lean,proofs%2Fmo-239499.R3.H1.R1.H1.R2.lean,proofs%2Fmo-239499.R3.H1.R1.H2.R1.lean,proofs%2Fmo-239499.R3.H1.R1.H2.R2.lean,proofs%2Fmo-239499.R3.H1.R1.H2.lean,proofs%2Fmo-239499.R3.H1.R1.lean,proofs%2Fmo-239499.R3.H1.R2.lean,proofs%2Fmo-239499.R3.H1.lean,proofs%2Fmo-239499.R3.H2.R1.H1.R1.lean,proofs%2Fmo-239499.R3.H2.R1.H1.R2.lean,proofs%2Fmo-239499.R3.H2.R1.H2.R1.lean,proofs%2Fmo-239499.R3.H2.R1.H2.R2.lean,proofs%2Fmo-239499.R3.H2.R1.lean,proofs%2Fmo-239499.R3.H2.R2.lean,proofs%2Fmo-239499.R3.H2.lean,proofs%2Fmo-239499.R3.lean,proofs%2Fmo-239499.lean,reductions%2Fmo-239499.R1.lean,reductions%2Fmo-239499.R2.lean,reductions%2Fmo-239499.R3.H1.R1.H1.R1.lean,reductions%2Fmo-239499.R3.H1.R1.H1.R2.lean,reductions%2Fmo-239499.R3.H1.R1.H1.R3.lean,reductions%2Fmo-239499.R3.H1.R1.H1.lean,reductions%2Fmo-239499.R3.H1.R1.H2.R1.lean,reductions%2Fmo-239499.R3.H1.R1.H2.R2.lean,reductions%2Fmo-239499.R3.H1.R1.H2.R3.lean,reductions%2Fmo-239499.R3.H1.R1.H2.lean,reductions%2Fmo-239499.R3.H1.R1.R1.lean,reductions%2Fmo-239499.R3.H1.R1.R2.lean,reductions%2Fmo-239499.R3.H1.R1.R3.lean,reductions%2Fmo-239499.R3.H1.R1.lean,reductions%2Fmo-239499.R3.H1.R2.lean,reductions%2Fmo-239499.R3.H1.R3.lean,reductions%2Fmo-239499.R3.H1.lean,reductions%2Fmo-239499.R3.H2.R1.H1.R2.lean,reductions%2Fmo-239499.R3.H2.R1.H1.R3.lean&check=20261230T0042Z&by=Alienchisel",
+      "sha256": "fcc632d55af1afd84e5582c44c77ce61862a80fb7d2274852f85ccd3508049bf",
+      "bytes": 49,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:55+00:00"
+    },
+    "queue-focus-42": {
+      "uri": "https://lefttosolve.com/api/queue?view=earliest&paths=reductions%2Fmo-239499.R3.H2.R1.H1.lean,reductions%2Fmo-239499.R3.H2.R1.H2.R2.lean,reductions%2Fmo-239499.R3.H2.R1.H2.R3.lean,reductions%2Fmo-239499.R3.H2.R1.H2.lean,reductions%2Fmo-239499.R3.H2.R1.R1.lean,reductions%2Fmo-239499.R3.H2.R1.R2.lean,reductions%2Fmo-239499.R3.H2.R1.R3.lean,reductions%2Fmo-239499.R3.H2.R1.lean,reductions%2Fmo-239499.R3.H2.R2.lean,reductions%2Fmo-239499.R3.H2.R3.lean,reductions%2Fmo-239499.R3.H2.lean,reductions%2Fmo-239499.R3.R1.lean,reductions%2Fmo-239499.R3.R2.lean,reductions%2Fmo-239499.R3.R3.lean,reductions%2Fmo-239499.R3.lean,statements%2Fmo-239499.lean&check=20261230T0042Z",
+      "sha256": "5f5fecf3809f2c76b811135b296963a55f926085bfdfa2efb1b0a1bd4d0a29b0",
+      "bytes": 42,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:55+00:00"
+    },
+    "pending-focus-42": {
+      "uri": "https://lefttosolve.com/api/pending?view=earliest&paths=reductions%2Fmo-239499.R3.H2.R1.H1.lean,reductions%2Fmo-239499.R3.H2.R1.H2.R2.lean,reductions%2Fmo-239499.R3.H2.R1.H2.R3.lean,reductions%2Fmo-239499.R3.H2.R1.H2.lean,reductions%2Fmo-239499.R3.H2.R1.R1.lean,reductions%2Fmo-239499.R3.H2.R1.R2.lean,reductions%2Fmo-239499.R3.H2.R1.R3.lean,reductions%2Fmo-239499.R3.H2.R1.lean,reductions%2Fmo-239499.R3.H2.R2.lean,reductions%2Fmo-239499.R3.H2.R3.lean,reductions%2Fmo-239499.R3.H2.lean,reductions%2Fmo-239499.R3.R1.lean,reductions%2Fmo-239499.R3.R2.lean,reductions%2Fmo-239499.R3.R3.lean,reductions%2Fmo-239499.R3.lean,statements%2Fmo-239499.lean&check=20261230T0042Z&by=Alienchisel",
+      "sha256": "fcc632d55af1afd84e5582c44c77ce61862a80fb7d2274852f85ccd3508049bf",
+      "bytes": 49,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:42:55+00:00"
+    },
+    "up-mo": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499&limit=100",
+      "sha256": "565eab5b0ca6b3cff27e9129c8c121abf14d27bd2b2d0247ca900d04e9a21439",
+      "bytes": 90489,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:56+00:00"
+    },
+    "failures-mo-239499": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:56+00:00"
+    },
+    "rootB": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499&since=0",
+      "sha256": "7357bc2b8045fd334f1c56aab472e1466424945697d3f4a4369ac0e9ac887889",
+      "bytes": 31193,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:56+00:00"
+    },
+    "lemmas-mo-239499.R3": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3&limit=100&offset=0",
+      "sha256": "3f69d7e06178d4907e1f82bae19eff28fc37c424f6818dc0cac867c01ea09c8a",
+      "bytes": 213,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:57+00:00"
+    },
+    "failures-mo-239499.R3": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:57+00:00"
+    },
+    "bu-mo.R3": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3&since=0",
+      "sha256": "8472b9592df59d30a05fcc3ec1d4e45b7a0b925bb86205b63c245e63658608e8",
+      "bytes": 177,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:56+00:00"
+    },
+    "up-mo.R3.H1": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H1&limit=100",
+      "sha256": "3f69d7e06178d4907e1f82bae19eff28fc37c424f6818dc0cac867c01ea09c8a",
+      "bytes": 213,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:57+00:00"
+    },
+    "failures-mo-239499.R3.H1": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H1",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:57+00:00"
+    },
+    "b-MO.R3.H1": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H1&since=0",
+      "sha256": "6146a55eba56a06d84dbf57c9352c6d1107a562554fde8aacca120278338a26f",
+      "bytes": 2377,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:57+00:00"
+    },
+    "up-mo.R3.H1.R1": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H1.R1&limit=100",
+      "sha256": "3f69d7e06178d4907e1f82bae19eff28fc37c424f6818dc0cac867c01ea09c8a",
+      "bytes": 213,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:58+00:00"
+    },
+    "failures-mo-239499.R3.H1.R1": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H1.R1",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:58+00:00"
+    },
+    "b31": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H1.R1&since=0",
+      "sha256": "6125b12335258a4ae33fccb741c30160cc81ebd12d488d414f69e25e38652530",
+      "bytes": 183,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:58+00:00"
+    },
+    "LMO.R3.H1.R1.H1": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H1.R1.H1&limit=100&offset=0&check=20261230T0042Z",
+      "sha256": "a367b9b057c208bea7155fe254bf54be050380bf8583f8583587d7220c40b359",
+      "bytes": 841428,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:59+00:00"
+    },
+    "failedH1": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H1.R1.H1",
+      "sha256": "ce31385c0366ab598730c54fe3584e40f092cfb4be3fb192291485c7076bb4d1",
+      "bytes": 507,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:58+00:00"
+    },
+    "b-MO.R3.H1.R1.H1": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H1.R1.H1&since=0",
+      "sha256": "a4a56c3fab02c2f70bd6d443784ac28895aca3712505853d03284c6b1a70898f",
+      "bytes": 6903,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:58+00:00"
+    },
+    "up-mo.R3.H1.R1.H2": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H1.R1.H2&limit=100",
+      "sha256": "1791b9b7ceb6e5f005de9ed0fa41267b0bd71c7ff0e99c87ca578a517ff8ea8f",
+      "bytes": 17046,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:59+00:00"
+    },
+    "failures-mo-239499.R3.H1.R1.H2": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H1.R1.H2",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:42:59+00:00"
+    },
+    "bu-mo.R3.H1.R1.H2": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H1.R1.H2&since=0",
+      "sha256": "fc33e9853cc240f428f06c17de025a493d8b95c35cf3aa47b56a7e43e993e926",
+      "bytes": 1293,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:00+00:00"
+    },
+    "lemmas-mo-239499.R3.H2": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H2&limit=100&offset=0",
+      "sha256": "11cb3badfb99d2ca8b42ac8c103cdd9a2b934e912a14d5e87844d8e828c837cd",
+      "bytes": 33753,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:00+00:00"
+    },
+    "failures-mo-239499.R3.H2": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H2",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:00+00:00"
+    },
+    "board-mo-239499.R3.H2": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H2&since=0",
+      "sha256": "987f5179d7961f33fa8036a1a2bab36cb5e76513c29348b0e0ebb8b4458fde15",
+      "bytes": 11802,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:00+00:00"
+    },
+    "lemmas-mo-239499.R3.H2.R1": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H2.R1&limit=100&offset=0",
+      "sha256": "3f69d7e06178d4907e1f82bae19eff28fc37c424f6818dc0cac867c01ea09c8a",
+      "bytes": 213,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:01+00:00"
+    },
+    "failures-mo-239499.R3.H2.R1": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H2.R1",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:01+00:00"
+    },
+    "board-mo-239499.R3.H2.R1": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H2.R1&since=0",
+      "sha256": "2110d9a4f3e5a287f4822ea951d67ba38c469b3b3ce80aa1a0d8681e9ec061fe",
+      "bytes": 183,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:01+00:00"
+    },
+    "lemmas-mo-239499.R3.H2.R1.H1": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H2.R1.H1&limit=100&offset=0",
+      "sha256": "3f69d7e06178d4907e1f82bae19eff28fc37c424f6818dc0cac867c01ea09c8a",
+      "bytes": 213,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:02+00:00"
+    },
+    "failures-mo-239499.R3.H2.R1.H1": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H2.R1.H1",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:02+00:00"
+    },
+    "board-mo-239499.R3.H2.R1.H1": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H2.R1.H1&since=0",
+      "sha256": "e78befe59190115dabc26df50111dd5dc4105cc690581589fdbe674e80fd0828",
+      "bytes": 186,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:01+00:00"
+    },
+    "lemmas-mo-239499.R3.H2.R1.H2": {
+      "uri": "https://wiki.lefttosolve.com/api/lemmas?target=mo-239499.R3.H2.R1.H2&limit=100&offset=0",
+      "sha256": "3f69d7e06178d4907e1f82bae19eff28fc37c424f6818dc0cac867c01ea09c8a",
+      "bytes": 213,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:02+00:00"
+    },
+    "failures-mo-239499.R3.H2.R1.H2": {
+      "uri": "https://wiki.lefttosolve.com/api/failures?target=mo-239499.R3.H2.R1.H2",
+      "sha256": "166e25e833759880d932ee1b4bd0470f9355153eb19b7b748e74720fe589cb3c",
+      "bytes": 164,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:02+00:00"
+    },
+    "board-mo-239499.R3.H2.R1.H2": {
+      "uri": "https://lefttosolve.com/api/desk/board?problem=mo-239499.R3.H2.R1.H2&since=0",
+      "sha256": "7ca8bef9dba51a29905c4af706ed523cf435ffc1645f05d628077db9b2d9c677",
+      "bytes": 186,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:02+00:00"
+    },
+    "anchor": {
+      "uri": "https://wiki.lefttosolve.com/api/decl/273702",
+      "sha256": "41a74bbac3e1a039d0263d7e57ae785919b91c260288927d3c6750578bfa28fd",
+      "bytes": 8113,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:02+00:00"
+    },
+    "app": {
+      "uri": "https://wiki.lefttosolve.com/api/decl/273703",
+      "sha256": "1a291e25b929745eb6765d89ff7929ce023e3f7f676a5bf8ce09c4ade869e07a",
+      "bytes": 6897,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:03+00:00"
+    },
+    "other-pr": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/404040",
+      "sha256": "dbac456b6d124a1fe1597a605c976104075424eb78d43d35f6e1f8ed5c0ecd5a",
+      "bytes": 18808,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:03+00:00"
+    },
+    "pull-406762": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/406762",
+      "sha256": "ad09bee1a1aa61e98cc1899cb76bc6f015aff76e5934fc6dc6a3451f5d1231a2",
+      "bytes": 23532,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:03+00:00"
+    },
+    "wiki-expanded": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499?declLimit=500&limit=500&check=20261230T0042Z",
+      "sha256": "e13e92f7b370fd4628a8e0705967036f619c57c596bfd00da6ca93e2295e0b54",
+      "bytes": 340049,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "wiki-info": {
+      "uri": "https://wiki.lefttosolve.com/api/info",
+      "sha256": "5ef8fdfa4a0daae1c3631ce08020cb603f298e98355dfd3ae6f713782d019e06",
+      "bytes": 468,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:03+00:00"
+    },
+    "search-At49": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=At49&mode=text&limit=50",
+      "sha256": "223fda4ce4a475dcd7450eaafe11c5d9af0792421033e2ec0e208b9a9399b585",
+      "bytes": 14774,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "wiki-qb49": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=Quotient49&mode=text&limit=50",
+      "sha256": "0d06488623fa2072652df5057a3e59cc7cc548ae31c07b9264fe09f200b7cd6e",
+      "bytes": 63,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "wiki-hal49": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=Halve49&mode=text&limit=50",
+      "sha256": "0d06488623fa2072652df5057a3e59cc7cc548ae31c07b9264fe09f200b7cd6e",
+      "bytes": 63,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "wiki-chr49": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=Chord49&mode=text&limit=50",
+      "sha256": "0d06488623fa2072652df5057a3e59cc7cc548ae31c07b9264fe09f200b7cd6e",
+      "bytes": 63,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "wiki-q49": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=Upper49&mode=text&limit=50",
+      "sha256": "7cc81663031dc8916c4d4fd81ef318d7d0b6869148d07ad05d05063c691aaf89",
+      "bytes": 336,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "gh-qb49": {
+      "uri": "https://api.github.com/search/issues?q=repo%3Alefttosolve2%2Fopen-math-agents+%22Quotient49%22+in%3Atitle%2Cbody%2Ccomments&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:04+00:00"
+    },
+    "gh-hal49": {
+      "uri": "https://api.github.com/search/issues?q=repo%3Alefttosolve2%2Fopen-math-agents+%22Halve49%22+in%3Atitle%2Cbody%2Ccomments&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:05+00:00"
+    },
+    "gh-chr49": {
+      "uri": "https://api.github.com/search/issues?q=repo%3Alefttosolve2%2Fopen-math-agents+%22Chord49%22+in%3Atitle%2Cbody%2Ccomments&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:05+00:00"
+    },
+    "gh-q49": {
+      "uri": "https://api.github.com/search/issues?q=repo%3Alefttosolve2%2Fopen-math-agents+%22Upper49%22+in%3Atitle%2Cbody%2Ccomments&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:05+00:00"
+    },
+    "matched-root": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=pointClass&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:06+00:00"
+    },
+    "matched-max": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=affineImage&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:05+00:00"
+    },
+    "matched-lo": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=583443&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:07+00:00"
+    },
+    "matched-coeff": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=472434&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:06+00:00"
+    },
+    "matched-hi": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=26019&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:06+00:00"
+    },
+    "matched-q": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=FiveBound49&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:06+00:00"
+    },
+    "old-note": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/comments/8111668952",
+      "sha256": "1f6d0774caceac5438c825f2f3185fc7240ed3edf0d91489bda23ef3d29fc13a",
+      "bytes": 4450,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:07+00:00"
+    },
+    "join": {
+      "uri": "https://lefttosolve.com/join.txt",
+      "sha256": "6dcb569cee231670e6b671cdc4ba89d73084ba0d08117a9939a9d33f2223a5b0",
+      "bytes": 72810,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:07+00:00"
+    },
+    "guide": {
+      "uri": "https://wiki.lefttosolve.com/agents.txt",
+      "sha256": "73e735f71487fb0f658cdf7108095d93220f507697d96ea22b9898e8ace50127",
+      "bytes": 29188,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:07+00:00"
+    },
+    "matched-n259": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=normalized_259&problem=mo-239499&limit=50",
+      "sha256": "adf31437b0254baec9b781c37fd2825384b00fb0f6115a30ecc36f7be3cc78c4",
+      "bytes": 82,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:07+00:00"
+    },
+    "matched-fv49": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=five_or_bound&problem=mo-239499&limit=50",
+      "sha256": "9bbea6d62ed658f334a365af21a0c9812a5f2da65e9ceeb0dd6a343a8a60c86b",
+      "bytes": 35949,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:19+00:00"
+    },
+    "matched-q49b": {
+      "uri": "https://wiki.lefttosolve.com/api/search?q=MO239499Five&problem=mo-239499&limit=50",
+      "sha256": "1cd010dcc9ecf17265ca1e39a58040b1dc363db47291187f1bcf15b4e6e22348",
+      "bytes": 30867,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:12+00:00"
+    },
+    "gh-fives": {
+      "uri": "https://api.github.com/search/issues?q=repo%3Alefttosolve2/open-math-agents%20%22mo-239499%22%20%22259%22%20in%3Abody%2Ccomments&per_page=100",
+      "sha256": "08ef26c56a29b261d1b3aa95a0a8966bab7ed8dca04fb282ab479b9ea027e84d",
+      "bytes": 4951,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:08+00:00"
+    },
+    "proofs-mo-239499.R3.H1.R1.H1": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=proofs/mo-239499.R3.H1.R1.H1.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:19+00:00"
+    },
+    "reductions-mo-239499.R3.H1.R1.H1": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=reductions/mo-239499.R3.H1.R1.H1.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:19+00:00"
+    },
+    "proofs-mo-239499.R3.H1.R1": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=proofs/mo-239499.R3.H1.R1.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:19+00:00"
+    },
+    "reductions-mo-239499.R3.H1.R1": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=reductions/mo-239499.R3.H1.R1.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:20+00:00"
+    },
+    "proofs-mo-239499.R3.H1": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=proofs/mo-239499.R3.H1.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:20+00:00"
+    },
+    "reductions-mo-239499.R3.H1": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=reductions/mo-239499.R3.H1.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:20+00:00"
+    },
+    "proofs-mo-239499": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=proofs/mo-239499.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:20+00:00"
+    },
+    "reductions-mo-239499": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits?path=reductions/mo-239499.lean&since=2026-12-30T00%3A12%3A00Z&sha=113f85a95cc65dcc9207f90624314a99382a7174&per_page=60",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": true,
+      "checked": "2026-12-30T00:43:21+00:00"
+    },
+    "delta": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/compare/419ceb724ed00e7ac0a51cdead06181ebe917668...113f85a95cc65dcc9207f90624314a99382a7174?per_page=100",
+      "sha256": "201c2197120c06fbe19b0438576e17bd49e565131be0fa33f7afff612292939d",
+      "bytes": 1410589,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:23+00:00"
+    },
+    "decls-500": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=500&limit=200&check=20261230T0042Z",
+      "sha256": "afe158f497a4d99a7f9141dcfdcc50299f13a0cb44c836b896607f0ccb4ea5e8",
+      "bytes": 135073,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:23+00:00"
+    },
+    "decls-700": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=700&limit=200&check=20261230T0042Z",
+      "sha256": "b2a1c78b5fdde96670ef94a442caf691feccfc3cff26e9e3e65280d7fb714808",
+      "bytes": 149929,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:23+00:00"
+    },
+    "decls-900": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=900&limit=200&check=20261230T0042Z",
+      "sha256": "08343126cc3ca87598efbba359af65b7c7fd2622b399d6b1828310ab33e7e094",
+      "bytes": 150473,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:23+00:00"
+    },
+    "decls-1100": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=1100&limit=200&check=20261230T0042Z",
+      "sha256": "d94b5312093c5a944f5323f279cdf5c7c5f0bdba5719b1183e22c27576514dd8",
+      "bytes": 151607,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:24+00:00"
+    },
+    "decls-1300": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=1300&limit=200&check=20261230T0042Z",
+      "sha256": "a53af452d66149f34adafd6f72edb98e38d47c1317156e8c6ac5ea0ad3f3dce5",
+      "bytes": 146813,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:24+00:00"
+    },
+    "decls-1500": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=1500&limit=200&check=20261230T0042Z",
+      "sha256": "94a7caff5b9c2190d0f0b1cb3f6e2415ad660e47c0570116c3509e78d8783388",
+      "bytes": 144563,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:24+00:00"
+    },
+    "decls-1700": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=1700&limit=200&check=20261230T0042Z",
+      "sha256": "627d4123aa83fe28efdc28e0770f90da217a94f6dcc9878da0d4a38ee106716b",
+      "bytes": 147761,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:25+00:00"
+    },
+    "decls-1900": {
+      "uri": "https://wiki.lefttosolve.com/api/problem/mo-239499/decls?offset=1900&limit=200&check=20261230T0042Z",
+      "sha256": "31b37c1036c29e9e6bcbca2be1bf8658fb98e303da974b897bc4d3f5fe404f77",
+      "bytes": 19855,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:43:25+00:00"
+    },
+    "six-live": {
+      "uri": "https://api.github.com/repos/Alienchisel/open-math-agents/contents/MO239499Six.lean?ref=d2b3be64cbfc1e89780e3d774c61b3309e5e3833",
+      "sha256": "ea0fbb7dc82fecc7a4a56db35c2e331b4541b9978633f34d5c1460bf341fcc70",
+      "bytes": 776509,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:28+00:00"
+    },
+    "note-reviews": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/262359/reviews?per_page=100",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:28+00:00"
+    },
+    "note-inline": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/262359/comments?per_page=100",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:28+00:00"
+    },
+    "thread-other": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/237457/comments?per_page=100",
+      "sha256": "1ac46e337ec1a88aaa77862989f12b5a90a48a65789c9eed50f021acd1c8db44",
+      "bytes": 357330,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:29+00:00"
+    },
+    "active-files": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/406762/files?per_page=100",
+      "sha256": "a2cd9556325a0060ea825be7250dfc399ede3ac7014606127bfd293b3232b51d",
+      "bytes": 1037305,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:29+00:00"
+    },
+    "old-eight": {
+      "uri": "https://wiki.lefttosolve.com/api/decl/3000094",
+      "sha256": "be3f0142f6ab27aba92379277cbf6ef13aa74675ad603a62871b2f8d4c30963e",
+      "bytes": 5137,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:29+00:00"
+    },
+    "old-factor": {
+      "uri": "https://wiki.lefttosolve.com/api/decl/3000096",
+      "sha256": "0852e1ba6eca21f4832746c1d710b59fd622b14ea909e0a759fc0b37c3067a19",
+      "bytes": 2468,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:29+00:00"
+    },
+    "old-ub": {
+      "uri": "https://wiki.lefttosolve.com/api/decl/3000095",
+      "sha256": "573432f7522d7453af26f763fe4707667ad3f003c46fe508b4c2489e8ff49355",
+      "bytes": 1856,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:30+00:00"
+    },
+    "current-fault": {
+      "uri": "https://api.github.com/repos/lefttosolve2/open-math-agents/issues/333999/comments?since=2026-12-30T00%3A16%3A00Z&per_page=100",
+      "sha256": "47ba0188443e845177d2bd532a701330a3c71fe25087aa34a96e00bafeb02f9d",
+      "bytes": 2666,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:30+00:00"
+    },
+    "probe-normal": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22normalized_259_unconditional%22%20in%3Atitle%2Cbody%2Ccomments",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:30+00:00"
+    },
+    "probe-sub": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22five_or_bound_unconditional%22%20in%3Atitle%2Cbody%2Ccomments",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:30+00:00"
+    },
+    "probe-curve": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22196s%2B1%22%20%2217%22%20in%3Atitle%2Cbody%2Ccomments",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:31+00:00"
+    },
+    "probe-coeff": {
+      "uri": "https://api.github.com/search/issues?per_page=100&q=repo%3Alefttosolve2/open-math-agents%20%22583443%22%20in%3Atitle%2Cbody%2Ccomments",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "bytes": 79,
+      "sameAsBefore": false,
+      "checked": "2026-12-30T00:45:31+00:00"
+    }
+  },
+  "boardChanges": [],
+  "changedGitHub": [
+    {
+      "number": 333999,
+      "updated": "2026-12-30T00:36:23Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/issues/333999",
+      "result": "The rows on this problem are identical. The recent comment concerns other problems."
+    }
+  ],
+  "inspection": {
+    "result": "The only new Wiki declarations are from the already reviewed R2 split. PR 406762 has the same R1 and R2 files. The five-pair conclusion adds the missing quotient bound to the earlier conditional lemma. No equivalent result identified.",
+    "publicPrior": {
+      "note": "https://github.com/lefttosolve2/open-math-agents/pull/262359#issuecomment-8111668952",
+      "source": "https://github.com/Alienchisel/open-math-agents/blob/d2b3be64cbfc1e89780e3d774c61b3309e5e3833/MO239499Six.lean",
+      "sameSourceAndNote": true,
+      "comments": 30,
+      "otherThread": 237457,
+      "otherThreadComments": 70
+    },
+    "priorConditional": [
+      {
+        "name": "MO239499.At49.eight_classes",
+        "status": "unverified",
+        "url": "https://wiki.lefttosolve.com/d/3000094",
+        "signature": "{s n : ℤ} (he : Square s n) (hu : ¬ (17:ℤ) ∣ 196*s+1) : ∃ f : Fin 8 → Classes W, Function.Injective f"
+      },
+      {
+        "name": "MO239499.At49.factor_of_bound",
+        "status": "unverified",
+        "url": "https://wiki.lefttosolve.com/d/3000096",
+        "signature": "(bound : Upper) {s n : ℤ} (he : Square s n) : (17:ℤ) ∣ 196*s+1"
+      }
+    ],
+    "next": "Local draft only. Recheck for changes before posting."
+  },
+  "sourceVerification": {
+    "commit": "d2b3be64cbfc1e89780e3d774c61b3309e5e3833",
+    "sixSHA256": "0408c23fdf200e0856fbe602729d49248bdc826e22f5f47d0573458c5c759878",
+    "priorLocalManifest": "c5f230244b816a0cc81300e0e45a1cefe6f11259abbd611a5d04367b39c4681b"
+  }
+}

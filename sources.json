@@ -1,0 +1,340 @@
+[
+  {
+    "module": "MO239499Six",
+    "sourceSHA256": "0408c23fdf200e0856fbe602729d49248bdc826e22f5f47d0573458c5c759878",
+    "bodySHA256": "ab676a3745de346e14c1f1c015516d96f125040b26cf3d9c8cc2da62fbfda794",
+    "extraEnds": 0
+  },
+  {
+    "module": "FieldTest49",
+    "sourceSHA256": "772a3692bf4480142bd22aa408530db98e6a6eeefb93dac8243778943050d64a",
+    "bodySHA256": "7cc7167db8bf551b666b352d291bc865ae9a7e4d68d6c91661d48cb78579340a",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "Places49",
+    "sourceSHA256": "f7138423d0448d38d7b670f2d8eb9458fbadf58baee91b869350e3e0f423fe57",
+    "bodySHA256": "60ccb407038ff8dddadb82e3019bc3854be8fbbd5d576d745d660102d38059cb",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Norm49",
+    "sourceSHA256": "097658e32ab390254ee96b1bc4c0d3fc344d6f41ee0a07ed2720c36d9dcf0854",
+    "bodySHA256": "28b16abf551f5bc7b5cf78211f398b65b2848a7696e534219c31dad9f6310b95",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Integral49",
+    "sourceSHA256": "8d1d1ed12643983884393eeb45cfc7cdedd51aafb4e89ceea15a318237621463",
+    "bodySHA256": "078bdd85d4930045f7792094124d851a3d785b4e5259b641003f75ccfafde978",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Regular49",
+    "sourceSHA256": "436f66a45a98e9ea8effe5e9c0363e0f68522e6d7403db800ab345c1da8760ef",
+    "bodySHA256": "4413099800518f0c515fce15a590cf760f4d28c6710ef8bbd691a5915a2ab29e",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Parity49",
+    "sourceSHA256": "b76c26e6aa5f698e878b13462ba713d5c6161a2a5cc9a6c12cf5c0c76e35604f",
+    "bodySHA256": "bd1d0e9b0e81fb91b859f3b7ba3c14dd070cf64a7d62651a335ec3abf12525de",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "PrimeTwo49",
+    "sourceSHA256": "02e3997b24a0fe762110c63c9a48a536365b4a294843e20b0d3fb24239faab3e",
+    "bodySHA256": "63895dc9b958506178697f60e94f6efa8c0b67888e194af93c2629915448a4e8",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "Distinguished49",
+    "sourceSHA256": "ec5dabad2c0af93df1c62c6e8436fdb786b527d836f5448d6e7b285d28854c03",
+    "bodySHA256": "63ce97ae25df880335367b424d31e13224643c537f2e17ae4e17b70a7f927b5f",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "SplitThree49",
+    "sourceSHA256": "9b2f606b239163284b6cf60a2dd93f154c3c1331a90387314532c2d733583e5d",
+    "bodySHA256": "ce699d29b3d89e8d579a9549d69403763fe1606401b4f289b26074581e02e731",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "QuadraticSeven49",
+    "sourceSHA256": "4541564fdcac1a2bf6986522fd6e6c1c7a81e77085521da7647ab2dd2061dd9e",
+    "bodySHA256": "8324f0a6ae1e71846f174c04575a3b711444a1fcefe28af278b2804588bdb1a4",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "PairSquare49",
+    "sourceSHA256": "a5d9f0c807a6a1c36d44bb4bfb3f9e4d2e37120bed01261a2e37413b286e3ce4",
+    "bodySHA256": "93078dc5a5089e7931983b4dd7bd8b9c66c4a0fbd15e0ca02d5943fe87c050df",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "MixedClass49",
+    "sourceSHA256": "dc0788c4aa49bd882dfe85516dcd001333b92429ff7782b3385ed6525ba631d9",
+    "bodySHA256": "c2afc15ec8c617dad76038c0a799b2607191216e07b007ed0d6e33cbb49e12ea",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "KernelBound49",
+    "sourceSHA256": "5824ab1e7b8f85c33f737572a424e224ad7bdcbb70739531dde095c49fd2f9ee",
+    "bodySHA256": "26a3f1938c0bb36480a40c4e9550c6d8f8a8ab97b37f563477521abb17f04d42",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "SmallPrimes49",
+    "sourceSHA256": "d46c17b901cdcac250439b22705e3c0dab53336a6005a58a2c2a40090c36eff1",
+    "bodySHA256": "3d8b42af1334700b781e3e1761777ca59b22cccc8fe609bb05a56b85ab282db0",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Minkowski49",
+    "sourceSHA256": "2896c065d5a96a511ac1419a3f77788b8746a3694c1d89055b328c3afaca6b29",
+    "bodySHA256": "1f0e01eb4699d2d988a4d3081829b3aa23039c48d62d4d132fcfdd3a7c2a7111",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "PrimeNorm49",
+    "sourceSHA256": "7ac8b834d9197154e7367feb9a3133b5a4fd1f8c2138ff958c203c36476780d0",
+    "bodySHA256": "d16a7b3bd57b808b28c329aae27a8167ce57498a3acd47cd49b17ce83dc8a2e9",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "RootTest49",
+    "sourceSHA256": "5d79fc8505b870ad9fde48d3f2c0efc056669d4c4d235cd895807a19a5284edf",
+    "bodySHA256": "1490aba412a184ae151b7db7a2c8386d0f38c588fc0e87619b1d759bbbf6903f",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "AtTwoThree49",
+    "sourceSHA256": "b5da9684b4f01fcff49cce5366f6d7bbb608d38d5e6094fd791e109726d0890e",
+    "bodySHA256": "3e84163ef88bbe8299a9024e717577f41a40762f41906dc10c5d4c06d2477e0d",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "RowCertificate49",
+    "sourceSHA256": "d9d0e7b1538de737303e543ae569664c8c0d8726782146f3bbd9407f74a57178",
+    "bodySHA256": "6f1dcefcb14026b3bbee96dd0df34aa40d9a5f2e78140ec012661566dccd47ca",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "PilotRows49",
+    "sourceSHA256": "f19f9d09c9ba752dc1aea3c06b315637e17a4d7585e249547df388fe008123be",
+    "bodySHA256": "fa4499a2e2a3b5db2499f9483d4f1240fcf5932736e24d362b46f4317ee1b019",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "RootInterval49",
+    "sourceSHA256": "6b79bcff9e9300fcd9b9df3443b72f4c93a52a36bc5a9237b46211883c546d6e",
+    "bodySHA256": "077b73c288192cb0371b5748bdaedc21f49ac52a232791e6f1b6597368ca656e",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Through73At49",
+    "sourceSHA256": "a341204021b10ca6f6ee58995fd6e44160bf93b9f0f51f249950d0c0acc47bc4",
+    "bodySHA256": "34ab0931913211d9035de86775aaf18ad25ee9e0897c96aaa859214482fe6667",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "EqualClass49",
+    "sourceSHA256": "d329c38c36f4be9d16ffce2adb09b25bfa24963a13f4a4816360bf43881bb6bc",
+    "bodySHA256": "f421b2549d897ee55be6820295468dd4c9fee76b53b833d56de5e2dc084b9950",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "UnitBound49",
+    "sourceSHA256": "974725cfb77301a2641408cdadeab9ea0c042c69dab08ebaf3ae0fab35f8ff0e",
+    "bodySHA256": "4909fbea74d9d22e2fbf5b5df18f196af499375c4fe5299fd5d8a793d2f0d401",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "LabelFiber49",
+    "sourceSHA256": "7f135adc842e8ab6c6fe4c4194d658450ce91bde8e60029467626a3afbfbb536",
+    "bodySHA256": "6ca91933977713f71410538ac4d1ee2e6e90aebb07a5fc93a210d797dec39145",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "PrincipalPatterns49",
+    "sourceSHA256": "fe617217dd8830cf75b3a3ebf070850fad941e028a2d1b3338d2d39255f3d9ca",
+    "bodySHA256": "0bed54ca515fdd9d14397c4f3fde8e825dc302a23bf74cc89a1f413bb03eda78",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Sixteen49",
+    "sourceSHA256": "f9afa4c3168c307221e731a1df1b3b008c0ffaa99e93966a5c249b632ae659f1",
+    "bodySHA256": "4c50303caa2cb7482c760138a32eea41cb7e9d4ee8db90727c34843ec3f9e7bf",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "AffineImage49",
+    "sourceSHA256": "424deb1bd1716b497153836bfeb675d0d627a34be90443d45cc55c8e34b0c579",
+    "bodySHA256": "8b0c5ac5e13b4c39d8ce23d6e87e31288d5c0f9c08a6a658de97c11d74651797",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "CandidateMembers49",
+    "sourceSHA256": "57f95a6c083d09fc3dd48b2a810a144c7c83ecded284056bcb5f51540b5aa7de",
+    "bodySHA256": "d7a0c3f34f1c463a426adf0d6e47af8ec908d5abe0c8fdb8bc165b2fcdfc9dff",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "FourClasses49",
+    "sourceSHA256": "836ff4c9df5846af6d88a4ed96fa3d0d6b1ce28c0aa647b266b1670fe54c4951",
+    "bodySHA256": "575efbe79600012cd3e95a86f622f3858c5cc43856d7308bd0278e21b09cbf7a",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Endpoint49",
+    "sourceSHA256": "a50df3668c55a637cabb97a26d27f5787f51130a734ce30de441b9b0c7c12b6b",
+    "bodySHA256": "448d1efc1459c6faf64bcf5869349bb64f441419831a12322838a5015bfae9af",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Upper3800At49",
+    "sourceSHA256": "4a18d20bec006f8c477a7a03c035b57844e42f35569f281d05a3f17cbf367768",
+    "bodySHA256": "abb54bc3de82a0480fef68acef6e6b6e6791382917211fcc4eda3b64b8c7d2d0",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Upper3500At49",
+    "sourceSHA256": "03751b20343e5498eca1cd02d2d24b0bfffede00d78d3509c9ea1227c8418618",
+    "bodySHA256": "690a6eaadb9fc0f5a829f794a603b295aa3bb385412f7e51a2b0167cf69d2d9a",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "FourBound49",
+    "sourceSHA256": "5873b4af853f615af634dd65ba1738a4f7e9edced01ff9fdcb2523433c97c566",
+    "bodySHA256": "03cfd6f76cdd7b73435f0d3de5391e76d47518e2c773a85f34de551ccb4dbfac",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Coeff49",
+    "sourceSHA256": "0985aad5c00762873933c2a93a5a174ece96a12b78e4aaeb7ff0a5dd7825a0de",
+    "bodySHA256": "ad5e14753b19e2f39016ec50d9b73e7d63718923b148b69a538f81572d865491",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "At17",
+    "sourceSHA256": "c20df6ae8a75c0bd398a5ff18835e782b39f474f16d84c9f2fb462bf71253f8f",
+    "bodySHA256": "5095b5a8c88fb360cf2ece27823c051a840604ac52d60135964beabedecf4da3",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "Link49",
+    "sourceSHA256": "21d90cbee345dbb27e93c098296c2512d8f8e062d51a97d124878243f4ae9cf0",
+    "bodySHA256": "64e3e9f89501551d04de37e42715e78a13bbfb861f5c87ab3df79e07998b24c6",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "AtTwo49",
+    "sourceSHA256": "1861db7eff728f93573ecc7938a42970e1b4392e20a7fc82bb2c1bdf6192a488",
+    "bodySHA256": "b515741f74fe1f0e1e848afbddd3029fc735858640a41d239bd96968b0a6f756",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "TwoClasses49",
+    "sourceSHA256": "dc3aa7c867d6b1f0c737758add8ca9a9fc3139b0bf791008a73ae5d3d8af4beb",
+    "bodySHA256": "080dc41bd6edff3b00a309922c7f571c4b3ad3bd5196520ab11da291b228cfd6",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "AtThree49",
+    "sourceSHA256": "53328dc60eb4b99540fc32342bc377242645d47e651d6c104ddef53b8ef620cd",
+    "bodySHA256": "61baf0a2da4cea61730d427cfc956253cdc45669885105892bfdfebf3dab62d9",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "ThreeLink49",
+    "sourceSHA256": "c1bf3d8ff7b0c4abeae3833805d0edce045120f21084da8bfd9fca5ea0c3eeb1",
+    "bodySHA256": "c9986722a9b83589c1d3851f9ae6669799b7d4d12ecb2efb13e31eb473d16d07",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "Eight49",
+    "sourceSHA256": "7d22c935cfe28bc6c5ce1bf9ebd4b76759d21ab6f294792ae7c988e2c4cf60d3",
+    "bodySHA256": "b13a942bb689212c4def8fe16b7aa6434cf50cfabda02e3ec851d3d1a8eb7ccd",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "FivePairs",
+    "sourceSHA256": "8b923935574b8a70a11bd9b3fda14d9f512a83c04ec10a00e589c065272bc3a3",
+    "bodySHA256": "a342e64dc48a466e22488c403f383f15b0118bcf5e1cdf813ecca778864f1c97",
+    "extraEnds": 0,
+    "omitted": [
+      "last49",
+      "all_small"
+    ]
+  },
+  {
+    "module": "Halve49",
+    "sourceSHA256": "267118bd284062090077d2d07ebad31c340de3eff35e0c40dbfb6b25e897d8be",
+    "bodySHA256": "3b5965384b1c9e5b1836395ed1f154d79920bad1908e917ceab0567aa569b304",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Chord49",
+    "sourceSHA256": "7a9a37ad7c8793c1728240842fb887d6b66e02b72c9e1408ac1f65ac171f3f01",
+    "bodySHA256": "1c8bd206788c37e39bbb0f68b9001378878fce3ed19a0ec4f43f01724ad9744b",
+    "extraEnds": 1,
+    "omitted": []
+  },
+  {
+    "module": "Upper49",
+    "sourceSHA256": "752b5cdedb087fcf891c8b69758a0a05a087e8c2acc172a73aa55d5fad52be2e",
+    "bodySHA256": "0729052cda0b77f86bf9bd5d605bea58b5d1a5c921e4cafdd756b8542a5e49e1",
+    "extraEnds": 0,
+    "omitted": []
+  },
+  {
+    "module": "FiveBound49",
+    "sourceSHA256": "bb11f550296e94f68f02e124432b4ebad5b5616b52be770783735369ce2e042b",
+    "bodySHA256": "dfcbe66c152bafacb62d5d001d01a1e819bbc45595078492e71a706baf45be08",
+    "extraEnds": 0,
+    "omitted": []
+  }
+]

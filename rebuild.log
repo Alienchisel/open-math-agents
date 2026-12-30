@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+-j1 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+
+Clean standalone build with no modular MO 239499 imports.
+MO239499Five.lean passed at 2026-12-30T01:00:28+00:00 in 443.684 s
+AuditMO239499Five.lean passed at 2026-12-30T01:00:38+00:00 in 9.717 s
+CheckReferences.lean passed at 2026-12-30T01:00:40+00:00 in 1.734 s
+ReplayLocal.lean passed at 2026-12-30T01:08:36+00:00 in 243.261 s
+
+50 axiom reports matched the earlier modular trial.
+All four explicit Lean claim tests passed.
+Allowed axioms   propext, Classical.choice, Quot.sound
+Checked 3639 types and 3600 bodies. None references MO239499.Coeff49.mul._unsafe_rec.
+Kernel replay passed for 3639 declarations from 1 local module.
+Merged 0 repeated theorem entries with identical types and proofs.
+Local proofs replayed separately under fresh names due to overlap with the libraries: 0.
+No local axioms. Excluded 1 compiler helper: MO239499.Coeff49.mul._unsafe_rec. The logical mul and every local proof were replayed without it.

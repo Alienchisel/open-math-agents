@@ -1,0 +1,4 @@
+Kernel replay passed for 3639 declarations from 1 local module.
+Merged 0 repeated theorem entries with identical types and proofs.
+Local proofs replayed separately under fresh names due to overlap with the libraries: 0.
+No local axioms. Excluded 1 compiler helper: MO239499.Coeff49.mul._unsafe_rec. The logical mul and every local proof were replayed without it.

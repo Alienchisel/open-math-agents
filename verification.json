@@ -1,0 +1,161 @@
+{
+  "options": [
+    "-j1",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false"
+  ],
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axiomChecks": 50,
+  "order": [
+    "MO239499Five",
+    "AuditMO239499Five"
+  ],
+  "kernelModules": [
+    "MO239499Five"
+  ],
+  "statementCheck": {
+    "earlier": [
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        49
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "previous": [
+      [
+        1,
+        49
+      ],
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "remaining": [
+      [
+        1,
+        259
+      ],
+      [
+        1,
+        331
+      ],
+      [
+        1,
+        337
+      ],
+      [
+        1,
+        349
+      ],
+      [
+        1,
+        379
+      ]
+    ],
+    "newlyRemoved": [
+      [
+        1,
+        49
+      ]
+    ],
+    "threshold": 463,
+    "lowerBound": 259,
+    "swappedOrder": true,
+    "normalizedHypothesesPreserved": true,
+    "exceptionalHypothesesPreserved": true,
+    "allClassBoundsSupplied": true,
+    "priorWitnessRows": 65,
+    "curveSubstitutions": 3
+  },
+  "arithmetic": {
+    "check_statement.py": "check_statement.log",
+    "check_prime_norm.py": "check_prime_norm.log",
+    "check_basis.py": "check_basis.log",
+    "check_table.py": "intervals.json",
+    "check_inputs.py": "check_inputs.log"
+  },
+  "hashes": {
+    "AuditMO239499Five.lean": "1f017d2765b5ee38e98d8b6931d4628908d1b8c21005722a0927be28e6d05251",
+    "AuditMO239499Five.log": "66082952ca6418f6320f071ffed9856d6d427123c55175083fde379a198e07d4",
+    "candidates.csv": "f6158ff4a82690436ac73cff248380b3104a9ec402fb67265534e4cdf3543f24",
+    "check_basis.log": "f449cd05bea1e85711e2fc46c13323e188ba6e81e04ebbd552d022ad91efc0f6",
+    "check_basis.py": "3e9bbf47861c2708c43ebb7a9026d1dd8d032313eae6785433cc47311c619773",
+    "check_inputs.log": "2ad3cc4a979648354b1c70dce6c03dfc9a80bd666b3744ccd02a0b489ff17330",
+    "check_inputs.py": "cf6dbfc993ebbf2c082ce486fe586fe82a6553782086f1a5e5724a9a4b224d06",
+    "check_prime_norm.log": "1786ffc695f3e22c431670defa5afbfa517a7c735414350e032cbdcf67421aa0",
+    "check_prime_norm.py": "f7f873ea25b3fd499dd7a6e9d8c98ab82cd618d0276a7eb3e963079da5401e09",
+    "check_statement.log": "64a7a084d14cc33ccda0e15d3c49a161848c38c263beae8d753418be5568601c",
+    "check_statement.py": "e65a664892d81ff4317e61a034c7c410b893186c0926a094b19e06b0e792fb8b",
+    "check_table.py": "29659ea122f9a77ff0c49014f335d248c44d3b3f8a53ca6e1175dc1e0a1aa4f8",
+    "CheckReferences.lean": "1245263d3e61b8837deae890776e9f0c5aa247af588d8a4701dd1aa7047b17fc",
+    "CheckReferences.log": "84b5395d2bc003f6797f07ef8ceb28729fcd81aa77bd3494f6ce09f6d39a43a2",
+    "comparison.json": "134508ff953b04a608e8dd06c3a1d20af0a24e397e02c0d0585cd224f3ccbdc0",
+    "full_table.csv": "09a856722cea2d3652d56ad3eb3eb78e0056104890363bddc96d3bfd8a078b3e",
+    "inputs.csv": "37b4315076c254ec5a7f2542a571ec18317b7067ca4180da3699f23d98997d20",
+    "intervals.json": "1cfe2cd48f5e72c40d8e1ad92fb70ef2c81d6990470b0992a9d16b6f77223df7",
+    "LICENSE-upstream.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "MO239499Five.lean": "b70d28c402cb8b090584bf686facc5020a331f544340e936762a3087a41138af",
+    "MO239499Five.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "NOTICE-upstream.txt": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "README.md": "0ab13ec43bb62a81d46809503e278589a0becd4ab71e45ec9b58b27539d6213a",
+    "rebuild.log": "b252f5b72a0c29e1c2b4c2a9ce9331574b0238710266bb566d93f0754b1289d5",
+    "ReplayLocal.lean": "d5c39e1c3b4565560f0a88ed6f6a37d69eb7581fdec5409f92f47560cd623ba6",
+    "ReplayLocal.log": "81927e5c24bb3ee7eedf78b3e7f8092e8ba469b7cf7a5716eba8a5bd930224b2",
+    "Research-note.md": "50315cc37cb27b1dee3509d2c0d2e61e92db37fb1a167e9978a73902b39aaf34",
+    "sources.json": "10b6f8f66fc00d0cbe74d28b930cb7061f5da7ac6844dd98920ac3d46a188d07",
+    "verify.py": "9805cc1a14bd61ae9f7db6e45d9075f3d41cc7332e92cd45dfbc31f0458af006",
+    "Wiki-check.md": "1fb81ba1b0200c928c8ac39b5f72d4d7f81f7fe53cfb6fe62733e65920d7b66b"
+  },
+  "kernelCount": 3639
+}

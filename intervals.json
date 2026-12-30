@@ -1,0 +1,108 @@
+{
+  "intervals": [
+    {
+      "lo": 7,
+      "hi": 73,
+      "file": "Through73At49.lean",
+      "table": "rows",
+      "primes": 18,
+      "residues": 702,
+      "pairs": 16
+    },
+    {
+      "lo": 74,
+      "hi": 599,
+      "file": "FourBound49.lean",
+      "table": "rows74",
+      "primes": 88,
+      "residues": 28584,
+      "pairs": 85
+    },
+    {
+      "lo": 600,
+      "hi": 1299,
+      "file": "FourBound49.lean",
+      "table": "rows600",
+      "primes": 102,
+      "residues": 96212,
+      "pairs": 98
+    },
+    {
+      "lo": 1300,
+      "hi": 1899,
+      "file": "FourBound49.lean",
+      "table": "rows1300",
+      "primes": 79,
+      "residues": 126129,
+      "pairs": 76
+    },
+    {
+      "lo": 1900,
+      "hi": 2349,
+      "file": "FourBound49.lean",
+      "table": "rows1900",
+      "primes": 58,
+      "residues": 123322,
+      "pairs": 58
+    },
+    {
+      "lo": 2350,
+      "hi": 2749,
+      "file": "FourBound49.lean",
+      "table": "rows2350",
+      "primes": 53,
+      "residues": 135615,
+      "pairs": 56
+    },
+    {
+      "lo": 2750,
+      "hi": 3169,
+      "file": "FourBound49.lean",
+      "table": "rows2750",
+      "primes": 48,
+      "residues": 141794,
+      "pairs": 44
+    },
+    {
+      "lo": 3170,
+      "hi": 3499,
+      "file": "FourBound49.lean",
+      "table": "rows3170",
+      "primes": 40,
+      "residues": 133394,
+      "pairs": 43
+    },
+    {
+      "lo": 3500,
+      "hi": 3799,
+      "file": "Upper3500At49.lean",
+      "table": "rows",
+      "primes": 39,
+      "residues": 142121,
+      "pairs": 46
+    },
+    {
+      "lo": 3800,
+      "hi": 3916,
+      "file": "Upper3800At49.lean",
+      "table": "rows",
+      "primes": 13,
+      "residues": 50159,
+      "pairs": 9
+    },
+    {
+      "lo": 3917,
+      "hi": 3923,
+      "file": "Endpoint49.lean",
+      "table": "rows",
+      "primes": 3,
+      "residues": 11759,
+      "pairs": 2
+    }
+  ],
+  "totals": {
+    "primes": 541,
+    "residues": 989791,
+    "pairs": 533
+  }
+}
