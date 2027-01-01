@@ -1,0 +1,522 @@
+{
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "leanCommit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "libraries": [
+    "aesop",
+    "batteries",
+    "importGraph",
+    "LeanSearchClient",
+    "mathlib",
+    "plausible",
+    "proofwidgets",
+    "Qq"
+  ],
+  "proofModules": [
+    "MO239499Five",
+    "MO239499Cubic337",
+    "MO239499Tests337",
+    "MO239499Rows01",
+    "MO239499Rows02",
+    "MO239499Rows03",
+    "MO239499Rows04",
+    "MO239499Rows05",
+    "MO239499Rows06",
+    "MO239499Rows07",
+    "MO239499Rows08",
+    "MO239499Rows09",
+    "MO239499Rows10",
+    "MO239499Rows11",
+    "MO239499Descent337",
+    "MO239499Four"
+  ],
+  "imports": {
+    "MO239499Five": [],
+    "MO239499Cubic337": [],
+    "MO239499Tests337": [
+      "MO239499Cubic337"
+    ],
+    "MO239499Rows01": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows02": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows03": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows04": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows05": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows06": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows07": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows08": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows09": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows10": [
+      "MO239499Tests337"
+    ],
+    "MO239499Rows11": [
+      "MO239499Tests337"
+    ],
+    "MO239499Descent337": [
+      "MO239499Five",
+      "MO239499Cubic337"
+    ],
+    "MO239499Four": [
+      "MO239499Descent337",
+      "MO239499Rows01",
+      "MO239499Rows02",
+      "MO239499Rows03",
+      "MO239499Rows04",
+      "MO239499Rows05",
+      "MO239499Rows06",
+      "MO239499Rows07",
+      "MO239499Rows08",
+      "MO239499Rows09",
+      "MO239499Rows10",
+      "MO239499Rows11"
+    ]
+  },
+  "buildOptions": {
+    "MO239499Five": [
+      "-j1",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Five.olean",
+      "MO239499Five.lean"
+    ],
+    "MO239499Cubic337": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Cubic337.olean",
+      "MO239499Cubic337.lean"
+    ],
+    "MO239499Tests337": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Tests337.olean",
+      "MO239499Tests337.lean"
+    ],
+    "MO239499Rows01": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows01.olean",
+      "MO239499Rows01.lean"
+    ],
+    "MO239499Rows02": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows02.olean",
+      "MO239499Rows02.lean"
+    ],
+    "MO239499Rows03": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows03.olean",
+      "MO239499Rows03.lean"
+    ],
+    "MO239499Rows04": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows04.olean",
+      "MO239499Rows04.lean"
+    ],
+    "MO239499Rows05": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows05.olean",
+      "MO239499Rows05.lean"
+    ],
+    "MO239499Rows06": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows06.olean",
+      "MO239499Rows06.lean"
+    ],
+    "MO239499Rows07": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows07.olean",
+      "MO239499Rows07.lean"
+    ],
+    "MO239499Rows08": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows08.olean",
+      "MO239499Rows08.lean"
+    ],
+    "MO239499Rows09": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows09.olean",
+      "MO239499Rows09.lean"
+    ],
+    "MO239499Rows10": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows10.olean",
+      "MO239499Rows10.lean"
+    ],
+    "MO239499Rows11": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Rows11.olean",
+      "MO239499Rows11.lean"
+    ],
+    "MO239499Descent337": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Descent337.olean",
+      "MO239499Descent337.lean"
+    ],
+    "MO239499Four": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "MO239499Four.olean",
+      "MO239499Four.lean"
+    ],
+    "AuditMO239499Four": [
+      "-j2",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "AuditMO239499Four.olean",
+      "AuditMO239499Four.lean"
+    ]
+  },
+  "groups": [
+    [
+      "MO239499Cubic337",
+      "MO239499Tests337"
+    ],
+    [
+      "MO239499Rows01"
+    ],
+    [
+      "MO239499Rows02"
+    ],
+    [
+      "MO239499Rows03"
+    ],
+    [
+      "MO239499Rows04"
+    ],
+    [
+      "MO239499Rows05"
+    ],
+    [
+      "MO239499Rows06"
+    ],
+    [
+      "MO239499Rows07"
+    ],
+    [
+      "MO239499Rows08"
+    ],
+    [
+      "MO239499Rows09"
+    ],
+    [
+      "MO239499Rows10"
+    ],
+    [
+      "MO239499Rows11"
+    ],
+    [
+      "MO239499Descent337",
+      "MO239499Four"
+    ]
+  ],
+  "replayCounts": [
+    1084,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    480
+  ],
+  "targets": {
+    "MO239499.Retro.After337.four_of_triple": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.After337.exceptional_four_unconditional": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.After337.four": "",
+    "MO239499.Retro.After337.four_count": "",
+    "MO239499.Retro.After337.avoid337": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.After337.four_or_bound_unconditional": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.five_or_bound_unconditional": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.exceptional_five_unconditional": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.exceptional_five": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.five_count": "",
+    "MO239499.At337.Count.descentBound": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Count.card_eq_two": "propext, Classical.choice, Quot.sound",
+    "MO239499.Exceptional.Case": "propext, Classical.choice, Quot.sound",
+    "MO239499.Exceptional.multiplier": "propext",
+    "MO239499.Exceptional.Fixed.improved_min": "propext, Classical.choice, Quot.sound",
+    "MO239499.Normalized.Triple": "",
+    "MO239499.Normalized.normalize": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.prime_branch": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.unit5": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.exclude337": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.extend343": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.large": "",
+    "MO239499.CurvePairs.N": "",
+    "MO239499.Nodal.DescentBound": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Count.affine_cases": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Count.point_cases": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Count.class_cases": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Count.representative": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Count.bijective": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.TwoAffine.point_cases": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Halve.halve_of_trivial": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Chord.cl_eq": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.P": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.known": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.TwoAffine.at_most_two": "propext, Classical.choice, Quot.sound",
+    "MO239499.Nodal.model": "propext, Quot.sound",
+    "MO239499.Nodal.cl": "propext, Classical.choice, Quot.sound",
+    "MO239499.Nodal.class_zero": "propext, Classical.choice, Quot.sound",
+    "MO239499.Nodal.twice": "propext, Classical.choice, Quot.sound",
+    "MO239499.Nodal.Classes": "propext, Classical.choice, Quot.sound",
+    "MO239499.Retro.normalized_259_unconditional": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.ClassCover.class_cover": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.ClassCover.product_bound": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.ClassCover.label_bound": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.four337": "propext, Classical.choice, Quot.sound",
+    "MO239499.At337.Block118299.checked": "propext",
+    "MO239499.At337.Block118099.checked": "propext",
+    "MO239499.At337.Block117099.checked": "propext",
+    "MO239499.At337.Block116099.checked": "propext",
+    "MO239499.At337.Block115099.checked": "propext",
+    "MO239499.At337.Block114099.checked": "propext",
+    "MO239499.At337.Block113099.checked": "propext",
+    "MO239499.At337.Block112099.checked": "propext",
+    "MO239499.At337.Block111099.checked": "propext",
+    "MO239499.At337.Block110099.checked": "propext",
+    "MO239499.At337.Block109099.checked": "propext",
+    "MO239499.At337.Block108099.checked": "propext",
+    "MO239499.At337.Block107099.checked": "propext",
+    "MO239499.At337.Block106099.checked": "propext",
+    "MO239499.At337.Block105099.checked": "propext",
+    "MO239499.At337.Block104099.checked": "propext",
+    "MO239499.At337.Block103099.checked": "propext",
+    "MO239499.At337.Block102099.checked": "propext",
+    "MO239499.At337.Block101099.checked": "propext",
+    "MO239499.At337.Block100099.checked": "propext",
+    "MO239499.At337.Block99099.checked": "propext",
+    "MO239499.At337.Block98099.checked": "propext",
+    "MO239499.At337.Block97099.checked": "propext",
+    "MO239499.At337.Block96099.checked": "propext",
+    "MO239499.At337.Block95099.checked": "propext",
+    "MO239499.At337.Block94099.checked": "propext",
+    "MO239499.At337.Block93099.checked": "propext",
+    "MO239499.At337.Block92099.checked": "propext",
+    "MO239499.At337.Block91099.checked": "propext",
+    "MO239499.At337.Block90099.checked": "propext",
+    "MO239499.At337.Block89099.checked": "propext",
+    "MO239499.At337.Block88099.checked": "propext",
+    "MO239499.At337.Block87099.checked": "propext",
+    "MO239499.At337.Block86099.checked": "propext",
+    "MO239499.At337.Block85099.checked": "propext",
+    "MO239499.At337.Block84099.checked": "propext",
+    "MO239499.At337.Block83099.checked": "propext",
+    "MO239499.At337.Block82099.checked": "propext",
+    "MO239499.At337.Block81099.checked": "propext",
+    "MO239499.At337.Block80099.checked": "propext",
+    "MO239499.At337.Block79099.checked": "propext",
+    "MO239499.At337.Block78099.checked": "propext",
+    "MO239499.At337.Block77099.checked": "propext",
+    "MO239499.At337.Block76099.checked": "propext",
+    "MO239499.At337.Block75099.checked": "propext",
+    "MO239499.At337.Block74099.checked": "propext",
+    "MO239499.At337.Block73099.checked": "propext",
+    "MO239499.At337.Block72099.checked": "propext",
+    "MO239499.At337.Block71099.checked": "propext",
+    "MO239499.At337.Block70099.checked": "propext",
+    "MO239499.At337.Block69099.checked": "propext",
+    "MO239499.At337.Block68099.checked": "propext",
+    "MO239499.At337.Block67099.checked": "propext",
+    "MO239499.At337.Block66099.checked": "propext",
+    "MO239499.At337.Block65099.checked": "propext",
+    "MO239499.At337.Block64099.checked": "propext",
+    "MO239499.At337.Block63099.checked": "propext",
+    "MO239499.At337.Block62099.checked": "propext",
+    "MO239499.At337.Block61099.checked": "propext",
+    "MO239499.At337.Block60099.checked": "propext",
+    "MO239499.At337.Block59099.checked": "propext",
+    "MO239499.At337.Block58099.checked": "propext",
+    "MO239499.At337.Block57099.checked": "propext",
+    "MO239499.At337.Block56099.checked": "propext",
+    "MO239499.At337.Block55099.checked": "propext",
+    "MO239499.At337.Block54099.checked": "propext",
+    "MO239499.At337.Block53099.checked": "propext",
+    "MO239499.At337.Block52099.checked": "propext",
+    "MO239499.At337.Block51099.checked": "propext",
+    "MO239499.At337.Block50099.checked": "propext",
+    "MO239499.At337.Block49099.checked": "propext",
+    "MO239499.At337.Block48099.checked": "propext",
+    "MO239499.At337.Block47099.checked": "propext",
+    "MO239499.At337.Block46099.checked": "propext",
+    "MO239499.At337.Block45099.checked": "propext",
+    "MO239499.At337.Block44099.checked": "propext",
+    "MO239499.At337.Block43099.checked": "propext",
+    "MO239499.At337.Block42099.checked": "propext",
+    "MO239499.At337.Block41099.checked": "propext",
+    "MO239499.At337.Block40099.checked": "propext",
+    "MO239499.At337.Block39099.checked": "propext",
+    "MO239499.At337.Block38099.checked": "propext",
+    "MO239499.At337.Block37099.checked": "propext",
+    "MO239499.At337.Block36099.checked": "propext",
+    "MO239499.At337.Block35099.checked": "propext",
+    "MO239499.At337.Block34099.checked": "propext",
+    "MO239499.At337.Block33099.checked": "propext",
+    "MO239499.At337.Block32099.checked": "propext",
+    "MO239499.At337.Block31099.checked": "propext",
+    "MO239499.At337.Block30099.checked": "propext",
+    "MO239499.At337.Block29099.checked": "propext",
+    "MO239499.At337.Block28099.checked": "propext",
+    "MO239499.At337.Block27099.checked": "propext",
+    "MO239499.At337.Block26099.checked": "propext",
+    "MO239499.At337.Block25099.checked": "propext",
+    "MO239499.At337.Block24099.checked": "propext",
+    "MO239499.At337.Block23099.checked": "propext",
+    "MO239499.At337.Block22099.checked": "propext",
+    "MO239499.At337.Block21099.checked": "propext",
+    "MO239499.At337.Block20099.checked": "propext",
+    "MO239499.At337.Block19099.checked": "propext",
+    "MO239499.At337.Block18099.checked": "propext",
+    "MO239499.At337.Block17099.checked": "propext",
+    "MO239499.At337.Block16099.checked": "propext",
+    "MO239499.At337.Block15099.checked": "propext",
+    "MO239499.At337.Block14099.checked": "propext",
+    "MO239499.At337.Block13099.checked": "propext",
+    "MO239499.At337.Block12099.checked": "propext",
+    "MO239499.At337.Block11099.checked": "propext",
+    "MO239499.At337.Block10099.checked": "propext",
+    "MO239499.At337.Block9099.checked": "propext",
+    "MO239499.At337.Block8099.checked": "propext",
+    "MO239499.At337.Block7099.checked": "propext",
+    "MO239499.At337.Block6099.checked": "propext",
+    "MO239499.At337.Block5099.checked": "propext",
+    "MO239499.At337.Block4099.checked": "propext",
+    "MO239499.At337.Block3099.checked": "propext",
+    "MO239499.At337.Block2099.checked": "propext",
+    "MO239499.At337.Block1424.checked": "propext",
+    "MO239499.At337.Block749.checked": "propext",
+    "MO239499.At337.Block74.checked": "propext"
+  },
+  "allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "references": "Checked 6061 types and 5993 bodies. None references MO239499.Coeff49.mul._unsafe_rec.\n",
+  "fiveReplay": "Kernel replay passed for 3639 declarations from 1 local module.\nMerged 0 repeated theorem entries with identical types and proofs.\nLocal proofs replayed separately under fresh names due to overlap with the libraries: 0.\nNo local axioms. Excluded 1 compiler helper: MO239499.Coeff49.mul._unsafe_rec. The logical mul and every local proof were replayed without it.\n",
+  "arithmetic": {
+    "intervals": 121,
+    "primes": 11143,
+    "witnesses": 11194,
+    "primesByRootCount": {
+      "0": 3697,
+      "1": 5572,
+      "2": 0,
+      "3": 1874
+    }
+  },
+  "verificationScope": "Fresh local Lean build of the sources, the audit and disjoint kernel replays over freshly compiled imports. The source checks and the kernel replay use separate methods.",
+  "hashes": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "AuditMO239499Four.lean": "3e9cac75fe78143aac75674245d37933551d3484f10f8407edfdb016375e634b",
+    "CheckReferences.lean": "1245263d3e61b8837deae890776e9f0c5aa247af588d8a4701dd1aa7047b17fc",
+    "LICENSE-upstream.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "MO239499Cubic337.lean": "253de6ae7108ae738538a370dc747e3850d65c9b2bd80fd483803344c2537020",
+    "MO239499Descent337.lean": "f40b712501ef3c58675f77c613442de50242f5afc13be32cf0633756ed1d2343",
+    "MO239499Five.lean": "b70d28c402cb8b090584bf686facc5020a331f544340e936762a3087a41138af",
+    "MO239499Four.lean": "387bd8de88d23f16660bfb85f634e052a0dd13bf7c62ccedcfa9f39fed7c23d9",
+    "MO239499Rows01.lean": "8f4a4189d2cd5e10b7423498db57d2f42c695b2dff977edcad7ead747bc7b5f4",
+    "MO239499Rows02.lean": "1ed353560e752e7f755efcf05415984080cf62165a3e34be1e0528c3046f0914",
+    "MO239499Rows03.lean": "9da15755feeaef2079f7d4d520422e14459e2bb1fec86fd870f4738ab58cd057",
+    "MO239499Rows04.lean": "f7a0b73543c5b685c171325ac51b42bb1095b024a1a20c5b251bef35a1f5b58f",
+    "MO239499Rows05.lean": "826835d8980672de95965c7627e3d29c7b5e162dd35e128751eb0dcb186824c8",
+    "MO239499Rows06.lean": "eca344c4cd85f26e31c04d36d59e0bb1ea7abce5d0c006a63df56eb5f2e27db4",
+    "MO239499Rows07.lean": "ab2da397e975279f5a4f3c184e1db373bbd1074f82d16157bca6ab2cb9825f67",
+    "MO239499Rows08.lean": "588a003e0bd2e7c862d643354553d2ee082fba7ebfafdd462bd60110d3429865",
+    "MO239499Rows09.lean": "fb620561aa838b898202e472cffe28c62893cbe9edfedc773629ff174664d726",
+    "MO239499Rows10.lean": "3978383e5e7a82a3d5939975e0e0e523ec4438659666c46c7c16bc34e56f1104",
+    "MO239499Rows11.lean": "3e67826534f8b06b7d3795b569ef3d0949af890f92c2f2ef590074bd69c9524c",
+    "MO239499Tests337.lean": "d4201032656fb0cbc7f48b1017bd7ffcdeff992cd40f9fc7a7679ae34d11cf3e",
+    "NOTICE-upstream.txt": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "README.md": "ee5a5b94073ef2bebadb425b7a5307ef9539824721c21e461b0499f93232e010",
+    "ReplayLocal.lean": "d5c39e1c3b4565560f0a88ed6f6a37d69eb7581fdec5409f92f47560cd623ba6",
+    "ReplayModules.lean": "eb3a01da39f8504a5132623373ab048ff063f28cce415a1cf838382656c107ba",
+    "check_rows.py": "66cc1f68c220d7e77747cf5f0eaa430ad3be9a8a6b4be60575c4ea654afb2a20",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "rebuild.log": "bf149271ba0cc808c060dfc4a46b44e8917affa1e576031ee002d2763a29cdbe",
+    "sources.json": "862fefd10a534b461836bc0a9c229d06b2e501ca39db584d690bdf72e374e960",
+    "verify.py": "d9c3e8dddd8cfc40c78dbe8a375f545561a13f595929954944ad76a3bc49e445"
+  }
+}

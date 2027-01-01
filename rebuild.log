@@ -1,0 +1,345 @@
+MO 239499 | Four candidate pairs below 463 | local Lean build
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Fresh build. Library search path contained only the build and external dependencies.
+All 16 proof modules compiled from the included sources. No project binaries were supplied.
+The assembly used separate Lean invocations. Each successful invocation is recorded below.
+UTC times refer to the original local run. The dependency order below is convenient for rebuilding.
+
+MO239499Five  2027-01-01T20:41:32+00:00  518.84s  exit 0
+lean -j1 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Five.olean MO239499Five.lean
+(no diagnostics)
+
+MO239499Cubic337  2027-01-01T20:44:06+00:00  35.97s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Cubic337.olean MO239499Cubic337.lean
+(no diagnostics)
+
+MO239499Tests337  2027-01-01T20:44:42+00:00  19.98s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Tests337.olean MO239499Tests337.lean
+(no diagnostics)
+
+MO239499Rows01  2027-01-01T20:45:28+00:00  87.57s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows01.olean MO239499Rows01.lean
+(no diagnostics)
+
+MO239499Rows02  2027-01-01T20:45:28+00:00  99.25s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows02.olean MO239499Rows02.lean
+(no diagnostics)
+
+MO239499Rows03  2027-01-01T20:45:28+00:00  97.9s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows03.olean MO239499Rows03.lean
+(no diagnostics)
+
+MO239499Rows04  2027-01-01T20:46:56+00:00  93.39s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows04.olean MO239499Rows04.lean
+(no diagnostics)
+
+MO239499Rows05  2027-01-01T20:47:06+00:00  90.9s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows05.olean MO239499Rows05.lean
+(no diagnostics)
+
+MO239499Rows06  2027-01-01T20:47:07+00:00  89.67s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows06.olean MO239499Rows06.lean
+(no diagnostics)
+
+MO239499Rows07  2027-01-01T20:48:29+00:00  82.23s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows07.olean MO239499Rows07.lean
+(no diagnostics)
+
+MO239499Rows08  2027-01-01T20:48:37+00:00  78.89s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows08.olean MO239499Rows08.lean
+(no diagnostics)
+
+MO239499Rows09  2027-01-01T20:48:37+00:00  72.9s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows09.olean MO239499Rows09.lean
+(no diagnostics)
+
+MO239499Rows10  2027-01-01T20:49:50+00:00  68.46s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows10.olean MO239499Rows10.lean
+(no diagnostics)
+
+MO239499Rows11  2027-01-01T20:49:51+00:00  56.14s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Rows11.olean MO239499Rows11.lean
+(no diagnostics)
+
+MO239499Descent337  2027-01-01T20:50:13+00:00  27.21s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Descent337.olean MO239499Descent337.lean
+(no diagnostics)
+
+MO239499Four  2027-01-01T20:52:01+00:00  19.44s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o MO239499Four.olean MO239499Four.lean
+(no diagnostics)
+
+AuditMO239499Four  2027-01-01T20:53:14+00:00  15.2s  exit 0
+lean -j2 -DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false -o AuditMO239499Four.olean AuditMO239499Four.lean
+'MO239499.Retro.After337.four_of_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.After337.exceptional_four_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.After337.four' does not depend on any axioms
+'MO239499.Retro.After337.four_count' does not depend on any axioms
+'MO239499.Retro.After337.avoid337' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.After337.four_or_bound_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.five_or_bound_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.exceptional_five_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.exceptional_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.five_count' does not depend on any axioms
+'MO239499.At337.Count.descentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Count.card_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Exceptional.Case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Exceptional.multiplier' depends on axioms: [propext]
+'MO239499.Exceptional.Fixed.improved_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Normalized.Triple' does not depend on any axioms
+'MO239499.Normalized.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.prime_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.unit5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.exclude337' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.extend343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.large' does not depend on any axioms
+'MO239499.CurvePairs.N' does not depend on any axioms
+'MO239499.Nodal.DescentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Count.affine_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Count.point_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Count.class_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Count.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Count.bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.TwoAffine.point_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Halve.halve_of_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Chord.cl_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.TwoAffine.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Nodal.model' depends on axioms: [propext, Quot.sound]
+'MO239499.Nodal.cl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Nodal.class_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Nodal.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Nodal.Classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.Retro.normalized_259_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.ClassCover.class_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.ClassCover.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.ClassCover.label_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.four337' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO239499.At337.Block118299.checked' depends on axioms: [propext]
+'MO239499.At337.Block118099.checked' depends on axioms: [propext]
+'MO239499.At337.Block117099.checked' depends on axioms: [propext]
+'MO239499.At337.Block116099.checked' depends on axioms: [propext]
+'MO239499.At337.Block115099.checked' depends on axioms: [propext]
+'MO239499.At337.Block114099.checked' depends on axioms: [propext]
+'MO239499.At337.Block113099.checked' depends on axioms: [propext]
+'MO239499.At337.Block112099.checked' depends on axioms: [propext]
+'MO239499.At337.Block111099.checked' depends on axioms: [propext]
+'MO239499.At337.Block110099.checked' depends on axioms: [propext]
+'MO239499.At337.Block109099.checked' depends on axioms: [propext]
+'MO239499.At337.Block108099.checked' depends on axioms: [propext]
+'MO239499.At337.Block107099.checked' depends on axioms: [propext]
+'MO239499.At337.Block106099.checked' depends on axioms: [propext]
+'MO239499.At337.Block105099.checked' depends on axioms: [propext]
+'MO239499.At337.Block104099.checked' depends on axioms: [propext]
+'MO239499.At337.Block103099.checked' depends on axioms: [propext]
+'MO239499.At337.Block102099.checked' depends on axioms: [propext]
+'MO239499.At337.Block101099.checked' depends on axioms: [propext]
+'MO239499.At337.Block100099.checked' depends on axioms: [propext]
+'MO239499.At337.Block99099.checked' depends on axioms: [propext]
+'MO239499.At337.Block98099.checked' depends on axioms: [propext]
+'MO239499.At337.Block97099.checked' depends on axioms: [propext]
+'MO239499.At337.Block96099.checked' depends on axioms: [propext]
+'MO239499.At337.Block95099.checked' depends on axioms: [propext]
+'MO239499.At337.Block94099.checked' depends on axioms: [propext]
+'MO239499.At337.Block93099.checked' depends on axioms: [propext]
+'MO239499.At337.Block92099.checked' depends on axioms: [propext]
+'MO239499.At337.Block91099.checked' depends on axioms: [propext]
+'MO239499.At337.Block90099.checked' depends on axioms: [propext]
+'MO239499.At337.Block89099.checked' depends on axioms: [propext]
+'MO239499.At337.Block88099.checked' depends on axioms: [propext]
+'MO239499.At337.Block87099.checked' depends on axioms: [propext]
+'MO239499.At337.Block86099.checked' depends on axioms: [propext]
+'MO239499.At337.Block85099.checked' depends on axioms: [propext]
+'MO239499.At337.Block84099.checked' depends on axioms: [propext]
+'MO239499.At337.Block83099.checked' depends on axioms: [propext]
+'MO239499.At337.Block82099.checked' depends on axioms: [propext]
+'MO239499.At337.Block81099.checked' depends on axioms: [propext]
+'MO239499.At337.Block80099.checked' depends on axioms: [propext]
+'MO239499.At337.Block79099.checked' depends on axioms: [propext]
+'MO239499.At337.Block78099.checked' depends on axioms: [propext]
+'MO239499.At337.Block77099.checked' depends on axioms: [propext]
+'MO239499.At337.Block76099.checked' depends on axioms: [propext]
+'MO239499.At337.Block75099.checked' depends on axioms: [propext]
+'MO239499.At337.Block74099.checked' depends on axioms: [propext]
+'MO239499.At337.Block73099.checked' depends on axioms: [propext]
+'MO239499.At337.Block72099.checked' depends on axioms: [propext]
+'MO239499.At337.Block71099.checked' depends on axioms: [propext]
+'MO239499.At337.Block70099.checked' depends on axioms: [propext]
+'MO239499.At337.Block69099.checked' depends on axioms: [propext]
+'MO239499.At337.Block68099.checked' depends on axioms: [propext]
+'MO239499.At337.Block67099.checked' depends on axioms: [propext]
+'MO239499.At337.Block66099.checked' depends on axioms: [propext]
+'MO239499.At337.Block65099.checked' depends on axioms: [propext]
+'MO239499.At337.Block64099.checked' depends on axioms: [propext]
+'MO239499.At337.Block63099.checked' depends on axioms: [propext]
+'MO239499.At337.Block62099.checked' depends on axioms: [propext]
+'MO239499.At337.Block61099.checked' depends on axioms: [propext]
+'MO239499.At337.Block60099.checked' depends on axioms: [propext]
+'MO239499.At337.Block59099.checked' depends on axioms: [propext]
+'MO239499.At337.Block58099.checked' depends on axioms: [propext]
+'MO239499.At337.Block57099.checked' depends on axioms: [propext]
+'MO239499.At337.Block56099.checked' depends on axioms: [propext]
+'MO239499.At337.Block55099.checked' depends on axioms: [propext]
+'MO239499.At337.Block54099.checked' depends on axioms: [propext]
+'MO239499.At337.Block53099.checked' depends on axioms: [propext]
+'MO239499.At337.Block52099.checked' depends on axioms: [propext]
+'MO239499.At337.Block51099.checked' depends on axioms: [propext]
+'MO239499.At337.Block50099.checked' depends on axioms: [propext]
+'MO239499.At337.Block49099.checked' depends on axioms: [propext]
+'MO239499.At337.Block48099.checked' depends on axioms: [propext]
+'MO239499.At337.Block47099.checked' depends on axioms: [propext]
+'MO239499.At337.Block46099.checked' depends on axioms: [propext]
+'MO239499.At337.Block45099.checked' depends on axioms: [propext]
+'MO239499.At337.Block44099.checked' depends on axioms: [propext]
+'MO239499.At337.Block43099.checked' depends on axioms: [propext]
+'MO239499.At337.Block42099.checked' depends on axioms: [propext]
+'MO239499.At337.Block41099.checked' depends on axioms: [propext]
+'MO239499.At337.Block40099.checked' depends on axioms: [propext]
+'MO239499.At337.Block39099.checked' depends on axioms: [propext]
+'MO239499.At337.Block38099.checked' depends on axioms: [propext]
+'MO239499.At337.Block37099.checked' depends on axioms: [propext]
+'MO239499.At337.Block36099.checked' depends on axioms: [propext]
+'MO239499.At337.Block35099.checked' depends on axioms: [propext]
+'MO239499.At337.Block34099.checked' depends on axioms: [propext]
+'MO239499.At337.Block33099.checked' depends on axioms: [propext]
+'MO239499.At337.Block32099.checked' depends on axioms: [propext]
+'MO239499.At337.Block31099.checked' depends on axioms: [propext]
+'MO239499.At337.Block30099.checked' depends on axioms: [propext]
+'MO239499.At337.Block29099.checked' depends on axioms: [propext]
+'MO239499.At337.Block28099.checked' depends on axioms: [propext]
+'MO239499.At337.Block27099.checked' depends on axioms: [propext]
+'MO239499.At337.Block26099.checked' depends on axioms: [propext]
+'MO239499.At337.Block25099.checked' depends on axioms: [propext]
+'MO239499.At337.Block24099.checked' depends on axioms: [propext]
+'MO239499.At337.Block23099.checked' depends on axioms: [propext]
+'MO239499.At337.Block22099.checked' depends on axioms: [propext]
+'MO239499.At337.Block21099.checked' depends on axioms: [propext]
+'MO239499.At337.Block20099.checked' depends on axioms: [propext]
+'MO239499.At337.Block19099.checked' depends on axioms: [propext]
+'MO239499.At337.Block18099.checked' depends on axioms: [propext]
+'MO239499.At337.Block17099.checked' depends on axioms: [propext]
+'MO239499.At337.Block16099.checked' depends on axioms: [propext]
+'MO239499.At337.Block15099.checked' depends on axioms: [propext]
+'MO239499.At337.Block14099.checked' depends on axioms: [propext]
+'MO239499.At337.Block13099.checked' depends on axioms: [propext]
+'MO239499.At337.Block12099.checked' depends on axioms: [propext]
+'MO239499.At337.Block11099.checked' depends on axioms: [propext]
+'MO239499.At337.Block10099.checked' depends on axioms: [propext]
+'MO239499.At337.Block9099.checked' depends on axioms: [propext]
+'MO239499.At337.Block8099.checked' depends on axioms: [propext]
+'MO239499.At337.Block7099.checked' depends on axioms: [propext]
+'MO239499.At337.Block6099.checked' depends on axioms: [propext]
+'MO239499.At337.Block5099.checked' depends on axioms: [propext]
+'MO239499.At337.Block4099.checked' depends on axioms: [propext]
+'MO239499.At337.Block3099.checked' depends on axioms: [propext]
+'MO239499.At337.Block2099.checked' depends on axioms: [propext]
+'MO239499.At337.Block1424.checked' depends on axioms: [propext]
+'MO239499.At337.Block749.checked' depends on axioms: [propext]
+'MO239499.At337.Block74.checked' depends on axioms: [propext]
+
+CheckReferences  2027-01-01T20:52:20+00:00  3.03s  exit 0
+lean --run CheckReferences.lean MO239499Five MO239499Cubic337 MO239499Tests337 MO239499Rows01 MO239499Rows02 MO239499Rows03 MO239499Rows04 MO239499Rows05 MO239499Rows06 MO239499Rows07 MO239499Rows08 MO239499Rows09 MO239499Rows10 MO239499Rows11 MO239499Descent337 MO239499Four
+Checked 6061 types and 5993 bodies. None references MO239499.Coeff49.mul._unsafe_rec.
+
+ReplayLocal  2027-01-01T20:50:12+00:00  263.49s  exit 0
+lean --run ReplayLocal.lean MO239499Five
+Kernel replay passed for 3639 declarations from 1 local module.
+Merged 0 repeated theorem entries with identical types and proofs.
+Local proofs replayed separately under fresh names due to overlap with the libraries: 0.
+No local axioms. Excluded 1 compiler helper: MO239499.Coeff49.mul._unsafe_rec. The logical mul and every local proof were replayed without it.
+
+Kernel-MO239499Cubic337  2027-01-01T20:50:40+00:00  11.17s  exit 0
+lean --run ReplayModules.lean MO239499Cubic337 MO239499Tests337
+Kernel replay passed for 1084 declarations from 2 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows01  2027-01-01T20:50:52+00:00  75.77s  exit 0
+lean --run ReplayModules.lean MO239499Rows01
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows02  2027-01-01T20:50:52+00:00  88.21s  exit 0
+lean --run ReplayModules.lean MO239499Rows02
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows03  2027-01-01T20:52:07+00:00  91.63s  exit 0
+lean --run ReplayModules.lean MO239499Rows03
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows04  2027-01-01T20:52:20+00:00  87.48s  exit 0
+lean --run ReplayModules.lean MO239499Rows04
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows05  2027-01-01T20:53:39+00:00  73.9s  exit 0
+lean --run ReplayModules.lean MO239499Rows05
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows06  2027-01-01T20:53:47+00:00  70.71s  exit 0
+lean --run ReplayModules.lean MO239499Rows06
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows07  2027-01-01T20:54:53+00:00  63.91s  exit 0
+lean --run ReplayModules.lean MO239499Rows07
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows08  2027-01-01T20:54:58+00:00  60.93s  exit 0
+lean --run ReplayModules.lean MO239499Rows08
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows09  2027-01-01T20:55:57+00:00  55.17s  exit 0
+lean --run ReplayModules.lean MO239499Rows09
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows10  2027-01-01T20:55:59+00:00  49.28s  exit 0
+lean --run ReplayModules.lean MO239499Rows10
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Rows11  2027-01-01T20:56:48+00:00  31.01s  exit 0
+lean --run ReplayModules.lean MO239499Rows11
+Kernel replay passed for 78 declarations from 1 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Kernel-MO239499Descent337  2027-01-01T20:52:23+00:00  9.98s  exit 0
+lean --run ReplayModules.lean MO239499Descent337 MO239499Four
+Kernel replay passed for 480 declarations from 2 local modules.
+Merged 0 repeated theorem entries with identical types and proofs.
+Also replayed 0 theorem proofs shared with the libraries under fresh names.
+No local axioms, unsafe or partial definitions in these modules.
+
+Separate integer cross-check on the row files
+{"intervals": 121, "primes": 11143, "witnesses": 11194, "primesByRootCount": {"0": 3697, "1": 5572, "2": 0, "3": 1874}}
